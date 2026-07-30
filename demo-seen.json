@@ -1,0 +1,3960 @@
+{
+  "_meta": {
+    "profile": "DEMO-DATEN (fiktiv) — Junior AI Engineer / AI Consultant / AI Automation Specialist, remote-DE oder ≤50 km, unbefristet",
+    "lastRun": "2025-11-06",
+    "runs": [
+      {
+        "id": "2025-10-31",
+        "date": "2025-10-31",
+        "label": "DEMO-Lauf 2025-10-31 (fiktive Daten)",
+        "note": "",
+        "counts": {
+          "match": 3,
+          "unverified": 6,
+          "closed": 2,
+          "excluded": 32
+        },
+        "engine": "ai-job-search-v2-deepcheck",
+        "tokensSpent": 138000
+      },
+      {
+        "id": "2025-11-01",
+        "date": "2025-11-01",
+        "label": "DEMO-Lauf 2025-11-01 (fiktive Daten)",
+        "note": "",
+        "counts": {
+          "match": 3,
+          "unverified": 6,
+          "closed": 2,
+          "excluded": 30
+        },
+        "engine": "ai-job-search-v2-deepcheck",
+        "tokensSpent": 172500,
+        "blockedHosts": [
+          "talentwall.example.net"
+        ]
+      },
+      {
+        "id": "2025-11-02",
+        "date": "2025-11-02",
+        "label": "DEMO-Lauf 2025-11-02 (fiktive Daten)",
+        "note": "",
+        "counts": {
+          "match": 3,
+          "unverified": 6,
+          "closed": 4,
+          "excluded": 32
+        },
+        "engine": "ai-job-search-v2-deepcheck",
+        "tokensSpent": 129750
+      },
+      {
+        "id": "2025-11-03",
+        "date": "2025-11-03",
+        "label": "DEMO-Lauf 2025-11-03 (fiktive Daten)",
+        "note": "",
+        "counts": {
+          "match": 3,
+          "unverified": 6,
+          "closed": 2,
+          "excluded": 31
+        },
+        "engine": "ai-job-search-v2-deepcheck",
+        "tokensSpent": 205000
+      },
+      {
+        "id": "2025-11-04",
+        "date": "2025-11-04",
+        "label": "DEMO-Lauf 2025-11-04 (fiktive Daten)",
+        "note": "",
+        "counts": {
+          "match": 3,
+          "unverified": 6,
+          "closed": 5,
+          "excluded": 31
+        },
+        "engine": "ai-job-search-v2-deepcheck",
+        "tokensSpent": 151250,
+        "blockedHosts": [
+          "ats-partner.example.org",
+          "hr-portal.example.org",
+          "jobs-mirror.example.org"
+        ]
+      },
+      {
+        "id": "2025-11-05",
+        "date": "2025-11-05",
+        "label": "DEMO-Lauf 2025-11-05 (fiktive Daten)",
+        "note": "",
+        "counts": {
+          "match": 2,
+          "unverified": 5,
+          "closed": 3,
+          "excluded": 31
+        },
+        "engine": "ai-job-search-v2-deepcheck",
+        "tokensSpent": 224500,
+        "passStats": [
+          {
+            "stage": "api",
+            "added": 121
+          },
+          {
+            "stage": "p1",
+            "added": 68
+          },
+          {
+            "stage": "p2",
+            "added": 29
+          }
+        ]
+      },
+      {
+        "id": "2025-11-06",
+        "date": "2025-11-06",
+        "label": "DEMO-Lauf 2025-11-06 (fiktive Daten)",
+        "note": "",
+        "counts": {
+          "match": 2,
+          "unverified": 5,
+          "closed": 4,
+          "excluded": 31
+        },
+        "engine": "ai-job-search-v2-deepcheck",
+        "tokensSpent": 149000,
+        "blockedHosts": [
+          "ats-partner.example.org"
+        ],
+        "pruefStats": {
+          "harvestGap": 0,
+          "staleFresh": 0
+        }
+      }
+    ],
+    "hostVerdicts": {
+      "ats-partner.example.org": {
+        "v": "SAUBER",
+        "date": "2025-11-06",
+        "note": "AGB geprüft: offizielles Bewerbermanagement-ATS, keine Automatisierungs-Verbote; Funktions-Probe: konkrete Anzeige lesbar — Freigabe wirkt."
+      },
+      "jobs-mirror.example.org": {
+        "v": "NEIN",
+        "date": "2025-11-05",
+        "note": "AGB untersagen automatisierte Abfragen — nicht aufnehmen."
+      }
+    }
+  },
+  "seen": [
+    {
+      "url": "https://careers.nova-semantic.example.org/junior-ai-engineer-m-w-d",
+      "company": "Nova Semantic",
+      "title": "Junior AI Engineer (m/w/d)",
+      "status": "included",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-06",
+      "fitScore": 82,
+      "dateConfirmed": true,
+      "date": "2025-10-30",
+      "location": "Remote (DE)",
+      "locationConfirmed": true,
+      "livenessConfirmed": true,
+      "scoredBy": "opus-deepcheck",
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Website geprüft: internes KI-Produktteam, alle Ausschluss-Kriterien unter der Schwelle (Fakt).",
+      "supersededUrls": [
+        "https://careers.nova-semantic.example.com/junior-ai-engineer-old"
+      ],
+      "applied": "2025-11-06",
+      "letterRequested": "2025-11-06",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: Junior AI Engineer — Nova Semantic (DEMO, fiktiv)\n\n**Verdikt: BEWERBEN (Fit 82/100).** Voll-Remote in Deutschland, unbefristet.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch — Conversational-AI-Produkt (Fakt, Website geprüft).\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- Repost erkannt: Anzeige unter neuer Job-ID wieder live, alte URL in der Historie.",
+      "note": "Voll-Remote DE. Bereits beworben, Anschreiben angefordert."
+    },
+    {
+      "url": "https://careers.verolix-labs.example.com/ai-consultant-junior",
+      "company": "Verolix Labs",
+      "title": "AI Consultant (Junior)",
+      "status": "included",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "fitScore": 74,
+      "dateConfirmed": true,
+      "date": "2025-10-28",
+      "location": "Leipzig (hybrid)",
+      "locationConfirmed": true,
+      "livenessConfirmed": true,
+      "scoredBy": "opus-deepcheck",
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Referenzen breit gestreut, Ausschluss-Kriterien unter der Schwelle (Schätzung).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: AI Consultant (Junior) — Verolix Labs (DEMO, fiktiv)\n\n**Verdikt: BEWERBEN (Fit 74/100).** Hybrid Leipzig, 2 Tage/Woche vor Ort — innerhalb des 50-km-Radius.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: Multi-Kunden-Beratung ohne Rotationszwang, Ausschluss-Kriterien unter der Schwelle (Schätzung).\n- Vertrag: unbefristete Festanstellung laut Anzeige",
+      "note": "Leipzig-HQ, hybrid — 50-km-Kriterium erfüllt. Unbefristet."
+    },
+    {
+      "url": "https://careers.cortexa-systems.example.org/ai-automation-engineer",
+      "company": "Cortexa Systems",
+      "title": "AI Automation Engineer",
+      "status": "included",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-01",
+      "fitScore": 66,
+      "dateConfirmed": false,
+      "date": "",
+      "location": "Remote (EU/DE)",
+      "locationConfirmed": true,
+      "livenessConfirmed": true,
+      "scoredBy": "opus-deepcheck",
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "SaaS-Anbieter für Workflow-Automation, keine Ausschluss-Kriterien im Fokus (Fakt).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: AI Automation Engineer — Cortexa Systems (DEMO, fiktiv)\n\n**Verdikt: BEWERBEN (Fit 66/100).** Remote-first inkl. Deutschland, unbefristet.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: Open-Source-Automation (n8n/Make-Klasse), unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- Anzeigedatum nicht kanonisch bestätigt — Liveness hart geprüft (HTTP 200).",
+      "note": "Remote-DE, Workflow-Automation, unbefristet. Datum unbestätigt, aber live."
+    },
+    {
+      "url": "https://careers.halcyon-data.example.com/ki-entwickler-w-m-d",
+      "company": "Halcyon Data",
+      "title": "KI-Entwickler (w/m/d)",
+      "status": "included-caution",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-02",
+      "fitScore": 58,
+      "dateConfirmed": true,
+      "date": "2025-11-01",
+      "location": "Remote (DE), Termine Halle (Saale)",
+      "locationConfirmed": true,
+      "livenessConfirmed": true,
+      "scoredBy": "opus-deepcheck",
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Multi-Kunden-Softwarehaus; ein Ausschluss-Kriterium knapp unter der Schwelle vorhanden (Schätzung).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: KI-Entwickler — Halcyon Data (DEMO, fiktiv)\n\n**Verdikt: BEWERBEN (Fit 58/100).** Remote-DE mit gelegentlichen Terminen in Halle (Saale) — im 50-km-Radius.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: Vorsicht — ein Ausschluss-Kriterium knapp unter der Schwelle — Grenzfall.\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- CAUTION: Kriterien-Grenzfall manuell gegenprüfen, bevor beworben wird.",
+      "note": "Grenzfall: ein Ausschluss-Kriterium knapp unter der Schwelle. Vor Bewerbung manuell prüfen."
+    },
+    {
+      "url": "https://careers.lumen-dialogue.example.com/ai-engineer-generative",
+      "company": "Lumen Dialogue",
+      "title": "AI Engineer (Generative)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "fitScore": 46,
+      "kurzFitScore": 58,
+      "dateConfirmed": true,
+      "date": "2025-10-26",
+      "location": "Remote (DE)",
+      "scoredBy": "opus-deepcheck",
+      "livenessConfirmed": true,
+      "locationConfirmed": true,
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Produktfirma Conversational Search, unkritisch (Fakt).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: AI Engineer (Generative) — Lumen Dialogue (DEMO, fiktiv)\n\n**Verdikt: PRÜFLISTE (Fit 46/100).** Remote-DE, unbefristet — aber Schwerpunkt Backend-Plattform, KI-Anteil ~30 %.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- Fit unter der Match-Schwelle 50 — Grenzfall, deine Entscheidung.",
+      "note": "Voll geprüft: Rolle nur teilweise KI — unter Match-Schwelle 50, Grenzfall für dich."
+    },
+    {
+      "url": "https://careers.fenwick-ai.example.com/ai-engineer-nlp",
+      "company": "Fenwick AI",
+      "title": "AI Engineer — NLP",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-01",
+      "fitScore": 63,
+      "dateConfirmed": true,
+      "date": "2025-10-22",
+      "location": "hybrid (Stadt unklar)",
+      "scoredBy": "opus-deepcheck",
+      "livenessConfirmed": true,
+      "locationConfirmed": false,
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Produktfirma NLP/Suche, unkritisch (Fakt).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: AI Engineer — NLP — Fenwick AI (DEMO, fiktiv)\n\n**Verdikt: BEWERBEN (Fit 63/100).** Standort unklar: \"hybrid\" genannt, aber ohne Stadt — Radius nicht bestätigbar.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- Standort NICHT positiv bestätigt → bleibt unverifiziert, kein Treffer.",
+      "note": "Fachlich Top, aber Standort nicht positiv bestätigbar (\"hybrid\" ohne Stadt). Manuell klären."
+    },
+    {
+      "url": "https://careers.orbita-automations.example.com/ai-automation-specialist",
+      "company": "Orbita Automations",
+      "title": "AI Automation Specialist",
+      "status": "unverified-CRITERIA-MISSING",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-02",
+      "fitScore": 62,
+      "dateConfirmed": false,
+      "date": "",
+      "location": "Remote (DE)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (Automation Specialist, n8n/Make)\n- Privater Kriterien-Bundle fehlte in diesem Lauf — Arbeitgeber/Kriterien NICHT geprüft",
+      "note": "Privater Kriterien-Bundle war in diesem Lauf nicht geladen — Arbeitgeber/Kriterien NICHT geprüft. Rollen-Fit grob geschätzt, aber nicht als Treffer behandeln."
+    },
+    {
+      "url": "https://talentwall.example.net/job/98213-genai-engineer",
+      "company": "Zephyra Analytics",
+      "title": "GenAI Engineer (Remote)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-03",
+      "fitScore": 71,
+      "dateConfirmed": false,
+      "date": "",
+      "location": "Remote (DE)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-04",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (GenAI Engineer)\n- Nur über Botwall-Board sichtbar — kanonische Arbeitgeber-Anzeige nicht gefunden\n- Standortsignal: \"Remote (Germany)\" laut Listing",
+      "note": "Nur über Botwall-Board sichtbar; kanonischer ATS-Link fehlt. Anzeige selbst nachsehen (🔍-Weg)."
+    },
+    {
+      "url": "https://jobs-mirror.example.org/listing/4471-junior-llm-engineer",
+      "company": "Quantid Robotics",
+      "title": "Junior LLM Engineer",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-04",
+      "fitScore": 66,
+      "dateConfirmed": false,
+      "date": "",
+      "location": "Remote (DE/AT)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "BLOCKED",
+      "sweepChecked": "2025-11-05",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt (LLM Engineer, Junior-Level explizit)\n- Host laut AGB-Prüfung nicht automatisiert abfragbar (Verdikt NEIN)",
+      "note": "Job-Spiegel-Portal; AGB-Verdikt NEIN — nur manuell nachsehbar."
+    },
+    {
+      "url": "https://careers.aurelio-vision.example.com/applied-ai-engineer",
+      "company": "Aurelio Vision",
+      "title": "Applied AI Engineer",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-05",
+      "fitScore": 68,
+      "dateConfirmed": true,
+      "date": "2025-10-18",
+      "location": "Köln / Remote",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepPrev": "UNKNOWN",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt (Applied AI, LangChain/RAG im Text)\n- Karriereseite mit eigener Bot-Abwehr — Live-Status nicht automatisch bestätigbar",
+      "note": "Eigene Bot-Abwehr auf der Karriereseite — nicht automatisch prüfbar. Manuell nachsehen."
+    },
+    {
+      "url": "https://careers.nimbus-cortex.example.org/ai-consultant-verwaltung",
+      "company": "Nimbus Cortex",
+      "title": "AI Consultant — Verwaltung",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-05",
+      "lastChanged": "2025-11-06",
+      "fitScore": 61,
+      "dateConfirmed": true,
+      "date": "2025-10-14",
+      "location": "Remote (DE)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "UNKNOWN",
+      "sweepChecked": "2025-10-27",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt (KI-Beratung öffentliche Hand, Umsetzungsfokus)\n- Portal antwortet seit Tagen mit Timeout — Live-Status offen",
+      "note": "Portal-Timeout seit Tagen (Redirect-Schleife) — chronisch, manuell nachsehen."
+    },
+    {
+      "url": "https://careers.vantiq-flows.example.org/jobs",
+      "company": "Vantiq Flows",
+      "title": "AI Workflow Engineer",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "fitScore": 72,
+      "dateConfirmed": false,
+      "date": "",
+      "location": "Remote (DE)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "upgradeChecked": "2025-11-06",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-10-29",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt (Workflow-Automation mit LLM-Agenten)\n- Fund zeigt nur auf die Karriere-Übersicht; die konkrete Anzeige war in 7 Tagen Ernte nicht kanonisierbar",
+      "note": "Karriereseite erreichbar, aber die konkrete Anzeige ist nicht auffindbar — Ernte erschöpft, selbst nachsehen."
+    },
+    {
+      "url": "https://ats-partner.example.org/jobs/7719-ki-spezialist-automatisierung",
+      "company": "Sylphware",
+      "title": "KI-Spezialist Automatisierung (m/w/d)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-01",
+      "fitScore": 69,
+      "dateConfirmed": false,
+      "date": "",
+      "location": "Remote (DE)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "BLOCKED",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt (KI-Spezialist, Automatisierung, n8n erwähnt)\n- Host von der Egress-Sperre blockiert — AGB-geprüft SAUBER, wartet auf deine Freigabe",
+      "note": "Egress-blockierter ATS-Host, AGB-geprüft SAUBER — Freigabe-Zeilen direkt an der Karte."
+    },
+    {
+      "url": "https://remotework.example.com/positions/9210-junior-ml-ai-engineer",
+      "company": "Kaleido NLP",
+      "title": "Junior ML / AI Engineer",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-02",
+      "fitScore": 47,
+      "dateConfirmed": true,
+      "date": "2025-10-25",
+      "location": "Remote (DE)",
+      "scoredBy": "opus-deepcheck",
+      "livenessConfirmed": true,
+      "locationConfirmed": true,
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Produktfirma ML-Tooling, unkritisch (Fakt).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: Junior ML / AI Engineer — Kaleido NLP (DEMO, fiktiv)\n\n**Verdikt: PRÜFLISTE (Fit 47/100).** Remote-DE, unbefristet — Rolle aber eher klassisches ML als LLM/Agenten.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- Fit unter der Match-Schwelle 50 — Grenzfall, deine Entscheidung.",
+      "note": "Voll geprüft: eher klassisches ML als LLM/Agenten — unter Match-Schwelle 50, Grenzfall für dich."
+    },
+    {
+      "url": "https://careers.terravox.example.com/ai-engineer-platform",
+      "company": "Terravox",
+      "title": "AI Engineer — Platform",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-03",
+      "fitScore": 67,
+      "dateConfirmed": true,
+      "date": "2025-10-20",
+      "location": "Remote (DE)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt (Plattform-Rolle mit LLM-Integrationen)\n- Anzeige live an konkreter URL — nächster Lauf macht den vollen Opus-Check",
+      "note": "Sweep: Anzeige LIVE an konkreter URL — der nächste Lauf zieht sie in den Opus-Check."
+    },
+    {
+      "url": "https://careers.mirador-ai.example.com/prompt-engineer-m-w-d",
+      "company": "Mirador AI",
+      "title": "Prompt Engineer (m/w/d)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-04",
+      "fitScore": 60,
+      "dateConfirmed": false,
+      "date": "",
+      "location": "Remote (DE)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "deepcheckRequested": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt (Prompt Engineering, RAG-Aufbau)\n- Frischer Fund aus dem neuesten Lauf — Anzeigentext per 🔍 übermittelt",
+      "note": "Frisch aus dem neuesten Lauf; Anzeigentext per 🔍 übermittelt — voller Opus-Check im nächsten Lauf."
+    },
+    {
+      "url": "https://careers.bellstrom-automata.example.com/ki-integrationsentwickler-m-w-d",
+      "company": "Bellstrom Automata",
+      "title": "KI-Integrationsentwickler (m/w/d)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-05",
+      "fitScore": 63,
+      "dateConfirmed": true,
+      "date": "2025-10-30",
+      "location": "Remote (DE)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "UNKNOWN",
+      "sweepPrev": "LIVE",
+      "sweepChecked": "2025-11-05",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt (KI-Integration, API-Anbindung von LLMs)\n- Karriereseite aktuell gestört (TLS-Fehler) — Sweep prüft täglich neu",
+      "note": "Seite aktuell gestört (TLS-Fehler) — Automatik prüft täglich neu."
+    },
+    {
+      "url": "https://careers.palewind-systems.example.com/ai-engineer",
+      "company": "Palewind Systems",
+      "title": "AI Engineer",
+      "status": "closed-dead",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "sweptFrom": "included",
+      "fitScore": 82,
+      "dateConfirmed": true,
+      "date": "2025-10-10",
+      "location": "Remote (DE)",
+      "scoredBy": "opus-deepcheck",
+      "dossier": "## Stelle: AI Engineer — Palewind Systems (DEMO, fiktiv)\n\n**Verdikt: BEWERBEN (Fit 82/100).** Voll-Remote in Deutschland, unbefristet.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: Produktfirma Robotik-Software, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige",
+      "note": "Sweep: Live-Check HTTP 410 Gone — vormaliger Treffer, Anzeige nach 3 Tagen entfernt."
+    },
+    {
+      "url": "https://careers.cindershift.example.org/genai-solutions-engineer",
+      "company": "Cindershift",
+      "title": "GenAI Solutions Engineer",
+      "status": "closed-soft-dead",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-01",
+      "sweptFrom": "included",
+      "fitScore": 77,
+      "dateConfirmed": true,
+      "date": "2025-10-24",
+      "location": "Remote (DE)",
+      "scoredBy": "opus-deepcheck",
+      "dossier": "## Stelle: GenAI Solutions Engineer — Cindershift (DEMO, fiktiv)\n\n**Verdikt: BEWERBEN (Fit 77/100).** Remote-DE, unbefristet.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: Agentur für GenAI-Integrationen, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige",
+      "note": "Sweep: leitet auf 'Position besetzt' um — vormaliger Treffer, schnell vergeben."
+    },
+    {
+      "url": "https://careers.novexa.example.com/ai-automation-manager",
+      "company": "Novexa",
+      "title": "AI Automation Manager",
+      "status": "closed-soft-dead",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-02",
+      "sweptFrom": "unverified",
+      "fitScore": 61,
+      "note": "Sweep: leitet auf 'Position filled' um."
+    },
+    {
+      "url": "https://careers.brightloom.example.com/ki-berater-m-w-d",
+      "company": "Brightloom",
+      "title": "KI Berater (m/w/d)",
+      "status": "closed-user-checked",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-02",
+      "fitScore": 57,
+      "userAction": "checked",
+      "note": "[Du, 2025-11-02] passt nicht, andere Ausrichtung."
+    },
+    {
+      "url": "https://careers.cardyn-labs.example.org/ai-engineer-data-platform",
+      "company": "Cardyn Labs",
+      "title": "AI Engineer — Data Platform",
+      "status": "closed-user-dismissed",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-02",
+      "fitScore": 55,
+      "userAction": "dismissed",
+      "note": "[Du, 2025-11-02] verworfen."
+    },
+    {
+      "url": "https://careers.elowen-tech.example.org/ai-automation-engineer-entry",
+      "company": "Elowen Tech",
+      "title": "AI Automation Engineer (Entry)",
+      "status": "closed-user-applied",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-06",
+      "fitScore": 64,
+      "userAction": "applied",
+      "applied": "2025-11-06",
+      "note": "[Du, 2025-11-06] beworben."
+    },
+    {
+      "url": "https://careers.fjordly.example.org/ai-consultant",
+      "company": "Fjordly",
+      "title": "AI Consultant",
+      "status": "closed-dead",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-03",
+      "note": "Sweep: HTTP 404 — Anzeige offline."
+    },
+    {
+      "url": "https://careers.greuze-ai.example.org/ai-engineering-expert-m-w-d",
+      "company": "Greuze AI",
+      "title": "AI Engineering Expert (m/w/d)",
+      "status": "excluded-title:Expert",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Tier-0: Titel enthält Expert — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.halyard-digital.example.org/ai-sales-development-representative",
+      "company": "Halyard Digital",
+      "title": "AI Sales Development Representative",
+      "status": "excluded-t1-role:not-ai",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-01",
+      "note": "Tier-1: Rolle primär Vertrieb, keine AI-IC-Rolle."
+    },
+    {
+      "url": "https://careers.ixora-systems.example.org/ai-engineer-relocation-eu",
+      "company": "Ixora Systems",
+      "title": "AI Engineer — relocation EU",
+      "status": "excluded-t1-employer:anonymous",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-02",
+      "note": "Tier-1: anonymer Vermittler/Relocation-Intermediär, kein echter Arbeitgeber."
+    },
+    {
+      "url": "https://careers.jansenware.example.com/ai-product-marketing-manager",
+      "company": "Jansenware",
+      "title": "AI Product Marketing Manager",
+      "status": "excluded-role-offrole",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-03",
+      "note": "Tier-1: Rolle primär Marketing/Produkt, keine AI-Engineering-Rolle."
+    },
+    {
+      "url": "https://careers.kestrel-flows.example.org/senior-ai-solution-architect",
+      "company": "Kestrel Flows",
+      "title": "Senior AI Solution Architect",
+      "status": "excluded-title:Senior",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Titel enthält Senior/Architect — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.lyrata-ai.example.org/ai-engineer-on-site-m-nchen",
+      "company": "Lyrata AI",
+      "title": "AI Engineer (On-site München)",
+      "status": "excluded-location-Munich",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-05",
+      "note": "5 Tage/Woche vor Ort in München (>50 km), keine Remote-Option."
+    },
+    {
+      "url": "https://careers.mossbyte.example.com/werkstudent-ki-automatisierung-m-w-d",
+      "company": "Mossbyte",
+      "title": "Werkstudent KI & Automatisierung (m/w/d)",
+      "status": "excluded-contract:Werkstudent",
+      "firstSeen": "2025-11-04",
+      "lastChanged": "2025-11-06",
+      "note": "Tier-0: Werkstudentenstelle — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.nyxel.example.org/ai-automation-freelancer-m-w-d",
+      "company": "Nyxel",
+      "title": "AI Automation Freelancer (m/w/d)",
+      "status": "excluded-contract:Freelance",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Tier-0: Freelance/Honorarbasis — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.obsidiq.example.org/ai-engineer-frankfurt-hybrid",
+      "company": "Obsidiq",
+      "title": "AI Engineer (Frankfurt, hybrid)",
+      "status": "excluded-location-Frankfurt",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-01",
+      "note": "Standort Frankfurt mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.perigon-ai.example.com/ai-engineer-m-w-d",
+      "company": "Perigon AI",
+      "title": "AI Engineer (m/w/d)",
+      "status": "excluded-employer",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-02",
+      "note": "Tier-0: Arbeitgeber steht auf der privaten Ausschlussliste (im Bundle, nicht öffentlich)."
+    },
+    {
+      "url": "https://careers.quillby.example.org/ki-trainer-dozent-m-w-d",
+      "company": "Quillby",
+      "title": "KI-Trainer / Dozent (m/w/d)",
+      "status": "excluded-role-training",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-03",
+      "note": "Rolle ist Bildungsanbieter/Dozent, keine AI-Engineering-Rolle."
+    },
+    {
+      "url": "https://careers.ravenna-systems.example.org/lead-ai-engineer",
+      "company": "Ravenna Systems",
+      "title": "Lead AI Engineer",
+      "status": "excluded-title:Lead",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Titel enthält Lead — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.solvex-labs.example.org/ai-automation-specialist-m-w-d",
+      "company": "Solvex Labs",
+      "title": "AI Automation Specialist (m/w/d)",
+      "status": "excluded-duplicate",
+      "firstSeen": "2025-11-05",
+      "lastChanged": "2025-11-05",
+      "note": "Repost der gleichen Anzeige unter neuer Board-ID — als Dublette gefaltet."
+    },
+    {
+      "url": "https://careers.tindrel.example.org/ai-developer-m-w-d",
+      "company": "Tindrel",
+      "title": "AI Developer (m/w/d)",
+      "status": "excluded-deepcheck",
+      "firstSeen": "2025-11-06",
+      "lastChanged": "2025-11-06",
+      "fitScore": 58,
+      "dateConfirmed": true,
+      "date": "2025-10-29",
+      "location": "Remote (DE)",
+      "scoredBy": "opus-deepcheck",
+      "dossier": "## Stelle: AI Developer — Tindrel (DEMO, fiktiv)\n\n**Verdikt: ABLEHNEN (Fit 58/100).** Remote-DE — aber Vertrag laut Anzeige auf 24 Monate befristet.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- Vertrag: befristet (24 Monate) — keine unbefristete Festanstellung.",
+      "note": "Tiefencheck: Vertrag befristet (24 Monate) — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.ulmara-systems.example.com/machine-learning-engineer-llm",
+      "company": "Ulmara Systems",
+      "title": "Machine Learning Engineer (LLM)",
+      "status": "excluded-deepcheck",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "fitScore": 61,
+      "dateConfirmed": true,
+      "date": "2025-10-21",
+      "location": "Berlin (4 Tage Präsenz)",
+      "scoredBy": "opus-deepcheck",
+      "dossier": "## Stelle: Machine Learning Engineer (LLM) — Ulmara Systems (DEMO, fiktiv)\n\n**Verdikt: ABLEHNEN (Fit 61/100).** Berlin mit Präsenzpflicht 4 Tage/Woche — weit außerhalb des 50-km-Radius, keine Remote-Option.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- Standort: Präsenzpflicht Berlin — Ausschluss nach Radius-Kriterium.",
+      "note": "Tiefencheck: Präsenzpflicht 4 Tage/Woche in Berlin (>50 km), keine Remote-Option."
+    },
+    {
+      "url": "https://careers.veyra-dynamics.example.com/ai-support-specialist",
+      "company": "Veyra Dynamics",
+      "title": "AI Support Specialist",
+      "status": "excluded-belowfloor",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-02",
+      "fitScore": 32,
+      "dateConfirmed": true,
+      "date": "2025-11-02",
+      "location": "Remote (DE)",
+      "scoredBy": "opus-deepcheck",
+      "kurzFitScore": 44,
+      "dossier": "## Stelle: AI Support Specialist — Veyra Dynamics (DEMO, fiktiv)\n\n**Verdikt: ABLEHNEN (Fit 32/100).** Remote-DE, unbefristet — aber Rolle ist 1st-Level-Support mit KI-Tools, kein Engineering.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- Fit 32 — unter der Archivgrenze 40 (Opus-bewertet).",
+      "note": "Voll geprüft: Support-Rolle mit KI-Tool-Nutzung, kein Engineering — Fit 32, unter der Archivgrenze."
+    },
+    {
+      "url": "https://jobsuche-aggregator.example.net/anzeige/55812",
+      "company": "Unbekannt (Vermittler)",
+      "title": "KI-Entwickler für internes Projekt (m/w/d)",
+      "status": "excluded-anonymous",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-02",
+      "fitScore": 57,
+      "dateConfirmed": false,
+      "date": "",
+      "scoredBy": "opus-deepcheck",
+      "dossier": "## Stelle: KI-Entwickler für internes Projekt — Arbeitgeber anonym (DEMO, fiktiv)\n\n**Verdikt: ABLEHNEN (Fit 57/100).** Anzeige ohne Arbeitgebernennung.\n\n- Rolle passt fachlich (KI-Entwicklung, LLM-Integration)\n- Arbeitgeber anonym (\"Unbekannt (Vermittler)\") — Kriterien NIE prüfbar\n- Anonymitäts-Regel: kein Arbeitgeber, kein Treffer",
+      "note": "Anonymes Posting über Vermittler — Arbeitgeber/Kriterien nie prüfbar, automatisch aussortiert."
+    },
+    {
+      "url": "https://careers.zephlox-labs.example.com/machine-learning-engineer-llm",
+      "company": "Zephlox Labs",
+      "title": "Machine Learning Engineer (LLM)",
+      "status": "included",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-03",
+      "fitScore": 83,
+      "dateConfirmed": true,
+      "date": "2025-10-10",
+      "location": "Leipzig (hybrid)",
+      "locationConfirmed": true,
+      "livenessConfirmed": true,
+      "scoredBy": "opus-deepcheck",
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Arbeitgeber geprüft: Produkt-/SaaS-Fokus, Ausschluss-Kriterien unter der Schwelle (Fakt).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: Machine Learning Engineer (LLM) — Zephlox Labs (DEMO, fiktiv)\n\n**Verdikt: BEWERBEN (Fit 83/100).** Hybrid im 50-km-Radius, unbefristet.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige",
+      "note": "Leipzig (hybrid) — 50-km-Kriterium erfüllt. Unbefristet."
+    },
+    {
+      "url": "https://careers.marnovo-ai.example.com/ai-engineer-m-w-d",
+      "company": "Marnovo AI",
+      "title": "AI Engineer (m/w/d)",
+      "status": "included",
+      "firstSeen": "2025-11-04",
+      "lastChanged": "2025-11-04",
+      "fitScore": 75,
+      "dateConfirmed": true,
+      "date": "2025-10-15",
+      "location": "Remote (DE), Termine Leipzig",
+      "locationConfirmed": true,
+      "livenessConfirmed": true,
+      "scoredBy": "opus-deepcheck",
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Arbeitgeber geprüft: Produkt-/SaaS-Fokus, Ausschluss-Kriterien unter der Schwelle (Fakt).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: AI Engineer (m/w/d) — Marnovo AI (DEMO, fiktiv)\n\n**Verdikt: BEWERBEN (Fit 75/100).** Hybrid im 50-km-Radius, unbefristet.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige",
+      "note": "Remote (DE), Termine Leipzig — 50-km-Kriterium erfüllt. Unbefristet."
+    },
+    {
+      "url": "https://careers.kelvara-systems.example.org/ai-engineer-m-w-d",
+      "company": "Kelvara Systems",
+      "title": "AI Engineer (m/w/d)",
+      "status": "included",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-05",
+      "fitScore": 69,
+      "dateConfirmed": true,
+      "date": "2025-10-16",
+      "location": "Remote (DE/AT)",
+      "locationConfirmed": true,
+      "livenessConfirmed": true,
+      "scoredBy": "opus-deepcheck",
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Arbeitgeber geprüft: Produkt-/SaaS-Fokus, Ausschluss-Kriterien unter der Schwelle (Fakt).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: AI Engineer (m/w/d) — Kelvara Systems (DEMO, fiktiv)\n\n**Verdikt: BEWERBEN (Fit 69/100).** Voll-Remote in Deutschland, unbefristet.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige",
+      "note": "Remote (DE/AT) — Voll-Remote DE. Unbefristet."
+    },
+    {
+      "url": "https://careers.tovelin-digital.example.org/conversational-ai-engineer",
+      "company": "Tovelin Digital",
+      "title": "Conversational AI Engineer",
+      "status": "included",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "fitScore": 81,
+      "dateConfirmed": true,
+      "date": "2025-10-19",
+      "location": "Halle (Saale) / hybrid",
+      "locationConfirmed": true,
+      "livenessConfirmed": true,
+      "scoredBy": "opus-deepcheck",
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Arbeitgeber geprüft: Produkt-/SaaS-Fokus, Ausschluss-Kriterien unter der Schwelle (Fakt).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: Conversational AI Engineer — Tovelin Digital (DEMO, fiktiv)\n\n**Verdikt: BEWERBEN (Fit 81/100).** Hybrid im 50-km-Radius, unbefristet.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige",
+      "note": "Halle (Saale) / hybrid — 50-km-Kriterium erfüllt. Unbefristet."
+    },
+    {
+      "url": "https://careers.braximo-dynamics.example.com/ki-entwickler-m-w-d",
+      "company": "Braximo Dynamics",
+      "title": "KI-Entwickler (m/w/d)",
+      "status": "included",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-01",
+      "fitScore": 68,
+      "dateConfirmed": true,
+      "date": "2025-10-19",
+      "location": "Remote (EU/DE)",
+      "locationConfirmed": true,
+      "livenessConfirmed": true,
+      "scoredBy": "opus-deepcheck",
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Arbeitgeber geprüft: Produkt-/SaaS-Fokus, Ausschluss-Kriterien unter der Schwelle (Fakt).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: KI-Entwickler (m/w/d) — Braximo Dynamics (DEMO, fiktiv)\n\n**Verdikt: BEWERBEN (Fit 68/100).** Voll-Remote in Deutschland, unbefristet.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige",
+      "note": "Remote (EU/DE) — Voll-Remote DE. Unbefristet."
+    },
+    {
+      "url": "https://careers.quenvor-works.example.org/nlp-engineer-m-w-d",
+      "company": "Quenvor Works",
+      "title": "NLP Engineer (m/w/d)",
+      "status": "included",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-02",
+      "fitScore": 59,
+      "dateConfirmed": true,
+      "date": "2025-10-23",
+      "location": "Remote (DE/AT)",
+      "locationConfirmed": true,
+      "livenessConfirmed": true,
+      "scoredBy": "opus-deepcheck",
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Arbeitgeber geprüft: Produkt-/SaaS-Fokus, Ausschluss-Kriterien unter der Schwelle (Schätzung).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: NLP Engineer (m/w/d) — Quenvor Works (DEMO, fiktiv)\n\n**Verdikt: BEWERBEN (Fit 59/100).** Voll-Remote in Deutschland, unbefristet.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Schätzung).\n- Vertrag: unbefristete Festanstellung laut Anzeige",
+      "note": "Remote (DE/AT) — Voll-Remote DE. Unbefristet."
+    },
+    {
+      "url": "https://careers.sarnexis-cortex.example.org/ai-integration-engineer-m-w-d",
+      "company": "Sarnexis Cortex",
+      "title": "AI Integration Engineer (m/w/d)",
+      "status": "included",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-03",
+      "fitScore": 65,
+      "dateConfirmed": true,
+      "date": "2025-10-10",
+      "location": "Remote (DE/AT)",
+      "locationConfirmed": true,
+      "livenessConfirmed": true,
+      "scoredBy": "opus-deepcheck",
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Arbeitgeber geprüft: Produkt-/SaaS-Fokus, Ausschluss-Kriterien unter der Schwelle (Fakt).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: AI Integration Engineer (m/w/d) — Sarnexis Cortex (DEMO, fiktiv)\n\n**Verdikt: BEWERBEN (Fit 65/100).** Voll-Remote in Deutschland, unbefristet.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige",
+      "note": "Remote (DE/AT) — Voll-Remote DE. Unbefristet."
+    },
+    {
+      "url": "https://careers.voltreau-automations.example.com/ai-automation-specialist-m-w-d",
+      "company": "Voltreau Automations",
+      "title": "AI Automation Specialist (m/w/d)",
+      "status": "included",
+      "firstSeen": "2025-11-04",
+      "lastChanged": "2025-11-04",
+      "fitScore": 58,
+      "dateConfirmed": true,
+      "date": "2025-10-21",
+      "location": "Halle (Saale) / hybrid",
+      "locationConfirmed": true,
+      "livenessConfirmed": true,
+      "scoredBy": "opus-deepcheck",
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Arbeitgeber geprüft: Produkt-/SaaS-Fokus, Ausschluss-Kriterien unter der Schwelle (Schätzung).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: AI Automation Specialist (m/w/d) — Voltreau Automations (DEMO, fiktiv)\n\n**Verdikt: BEWERBEN (Fit 58/100).** Hybrid im 50-km-Radius, unbefristet.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Schätzung).\n- Vertrag: unbefristete Festanstellung laut Anzeige",
+      "note": "Halle (Saale) / hybrid — 50-km-Kriterium erfüllt. Unbefristet."
+    },
+    {
+      "url": "https://careers.ondavia-analytics.example.org/rag-engineer-m-w-d",
+      "company": "Ondavia Analytics",
+      "title": "RAG Engineer (m/w/d)",
+      "status": "included",
+      "firstSeen": "2025-11-05",
+      "lastChanged": "2025-11-05",
+      "fitScore": 79,
+      "dateConfirmed": true,
+      "date": "2025-10-14",
+      "location": "Remote (DE/AT)",
+      "locationConfirmed": true,
+      "livenessConfirmed": true,
+      "scoredBy": "opus-deepcheck",
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Arbeitgeber geprüft: Produkt-/SaaS-Fokus, Ausschluss-Kriterien unter der Schwelle (Fakt).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: RAG Engineer (m/w/d) — Ondavia Analytics (DEMO, fiktiv)\n\n**Verdikt: BEWERBEN (Fit 79/100).** Voll-Remote in Deutschland, unbefristet.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige",
+      "note": "Remote (DE/AT) — Voll-Remote DE. Unbefristet."
+    },
+    {
+      "url": "https://careers.yrixis-flows.example.com/genai-engineer-remote",
+      "company": "Yrixis Flows",
+      "title": "GenAI Engineer (Remote)",
+      "status": "included",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-06",
+      "fitScore": 82,
+      "dateConfirmed": true,
+      "date": "2025-10-18",
+      "location": "Remote (DE)",
+      "locationConfirmed": true,
+      "livenessConfirmed": true,
+      "scoredBy": "opus-deepcheck",
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Arbeitgeber geprüft: Produkt-/SaaS-Fokus, Ausschluss-Kriterien unter der Schwelle (Fakt).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: GenAI Engineer (Remote) — Yrixis Flows (DEMO, fiktiv)\n\n**Verdikt: BEWERBEN (Fit 82/100).** Voll-Remote in Deutschland, unbefristet.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige",
+      "note": "Remote (DE) — Voll-Remote DE. Unbefristet."
+    },
+    {
+      "url": "https://careers.pembero-technologies.example.com/ai-developer-m-w-d",
+      "company": "Pembero Technologies",
+      "title": "AI Developer (m/w/d)",
+      "status": "included",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "fitScore": 76,
+      "dateConfirmed": true,
+      "date": "2025-10-28",
+      "location": "Remote (DE), Termine Leipzig",
+      "locationConfirmed": true,
+      "livenessConfirmed": true,
+      "scoredBy": "opus-deepcheck",
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Arbeitgeber geprüft: Produkt-/SaaS-Fokus, Ausschluss-Kriterien unter der Schwelle (Fakt).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: AI Developer (m/w/d) — Pembero Technologies (DEMO, fiktiv)\n\n**Verdikt: BEWERBEN (Fit 76/100).** Hybrid im 50-km-Radius, unbefristet.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige",
+      "note": "Remote (DE), Termine Leipzig — 50-km-Kriterium erfüllt. Unbefristet."
+    },
+    {
+      "url": "https://careers.crelith-software.example.com/ai-solutions-engineer",
+      "company": "Crelith Software",
+      "title": "AI Solutions Engineer",
+      "status": "included",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-01",
+      "fitScore": 80,
+      "dateConfirmed": true,
+      "date": "2025-10-19",
+      "location": "Remote (EU/DE)",
+      "locationConfirmed": true,
+      "livenessConfirmed": true,
+      "scoredBy": "opus-deepcheck",
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Arbeitgeber geprüft: Produkt-/SaaS-Fokus, Ausschluss-Kriterien unter der Schwelle (Schätzung).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: AI Solutions Engineer — Crelith Software (DEMO, fiktiv)\n\n**Verdikt: BEWERBEN (Fit 80/100).** Voll-Remote in Deutschland, unbefristet.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Schätzung).\n- Vertrag: unbefristete Festanstellung laut Anzeige",
+      "note": "Remote (EU/DE) — Voll-Remote DE. Unbefristet."
+    },
+    {
+      "url": "https://careers.wovance-labs.example.com/ai-integration-engineer-m-w-d",
+      "company": "Wovance Labs",
+      "title": "AI Integration Engineer (m/w/d)",
+      "status": "included",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-02",
+      "fitScore": 83,
+      "dateConfirmed": true,
+      "date": "2025-10-18",
+      "location": "100 % Remote (Deutschland)",
+      "locationConfirmed": true,
+      "livenessConfirmed": true,
+      "scoredBy": "opus-deepcheck",
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Arbeitgeber geprüft: Produkt-/SaaS-Fokus, Ausschluss-Kriterien unter der Schwelle (Fakt).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: AI Integration Engineer (m/w/d) — Wovance Labs (DEMO, fiktiv)\n\n**Verdikt: BEWERBEN (Fit 83/100).** Voll-Remote in Deutschland, unbefristet.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige",
+      "note": "100 % Remote (Deutschland) — Voll-Remote DE. Unbefristet."
+    },
+    {
+      "url": "https://careers.trilune-ai.example.com/ai-consultant-junior",
+      "company": "Trilune AI",
+      "title": "AI Consultant (Junior)",
+      "status": "included",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-03",
+      "fitScore": 66,
+      "dateConfirmed": true,
+      "date": "2025-10-11",
+      "location": "Leipzig (hybrid)",
+      "locationConfirmed": true,
+      "livenessConfirmed": true,
+      "scoredBy": "opus-deepcheck",
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Arbeitgeber geprüft: Produkt-/SaaS-Fokus, Ausschluss-Kriterien unter der Schwelle (Schätzung).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: AI Consultant (Junior) — Trilune AI (DEMO, fiktiv)\n\n**Verdikt: BEWERBEN (Fit 66/100).** Hybrid im 50-km-Radius, unbefristet.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Schätzung).\n- Vertrag: unbefristete Festanstellung laut Anzeige",
+      "note": "Leipzig (hybrid) — 50-km-Kriterium erfüllt. Unbefristet."
+    },
+    {
+      "url": "https://careers.norvexa-systems.example.org/nlp-engineer-m-w-d",
+      "company": "Norvexa Systems",
+      "title": "NLP Engineer (m/w/d)",
+      "status": "included",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-04",
+      "fitScore": 61,
+      "dateConfirmed": true,
+      "date": "2025-10-28",
+      "location": "100 % Remote (Deutschland)",
+      "locationConfirmed": true,
+      "livenessConfirmed": true,
+      "scoredBy": "opus-deepcheck",
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Arbeitgeber geprüft: Produkt-/SaaS-Fokus, Ausschluss-Kriterien unter der Schwelle (Schätzung).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: NLP Engineer (m/w/d) — Norvexa Systems (DEMO, fiktiv)\n\n**Verdikt: BEWERBEN (Fit 61/100).** Voll-Remote in Deutschland, unbefristet.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Schätzung).\n- Vertrag: unbefristete Festanstellung laut Anzeige",
+      "note": "100 % Remote (Deutschland) — Voll-Remote DE. Unbefristet."
+    },
+    {
+      "url": "https://careers.baxenfeld-digital.example.org/junior-ai-engineer-m-w-d",
+      "company": "Baxenfeld Digital",
+      "title": "Junior AI Engineer (m/w/d)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-06",
+      "fitScore": 48,
+      "location": "Remote (EU/DE)",
+      "dateConfirmed": true,
+      "date": "2025-10-26",
+      "scoredBy": "opus-deepcheck",
+      "livenessConfirmed": true,
+      "locationConfirmed": true,
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Arbeitgeber geprüft, unkritisch (Fakt).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: Junior AI Engineer (m/w/d) — Baxenfeld Digital (DEMO, fiktiv)\n\n**Verdikt: PRÜFLISTE (Fit 48/100).** Remote-DE, unbefristet — KI-Anteil der Rolle aber nur ~32 %.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- Fit unter der Match-Schwelle 50 — Grenzfall, deine Entscheidung.",
+      "note": "Voll geprüft: unter der Match-Schwelle 50 — Grenzfall für dich."
+    },
+    {
+      "url": "https://jobsuche-aggregator.example.net/job/10001-nlp-engineer-m-w-d",
+      "company": "Delarq Dynamics",
+      "title": "NLP Engineer (m/w/d)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "fitScore": 61,
+      "location": "Remote (DE)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (NLP Engineer (m/w/d))\n- Nur über ein Botwall-Board sichtbar — kanonische Arbeitgeber-Anzeige nicht gefunden.",
+      "note": "Nur über Botwall-Board sichtbar; kanonischer ATS-Link fehlt — selbst nachsehen (🔍-Weg)."
+    },
+    {
+      "url": "https://careers.fivora-works.example.com/ki-berater-m-w-d",
+      "company": "Fivora Works",
+      "title": "KI-Berater (m/w/d)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-01",
+      "fitScore": 53,
+      "location": "100 % Remote (Deutschland)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (KI-Berater (m/w/d))\n- Karriereseite mit eigener Bot-Abwehr — Live-Status nicht automatisch bestätigbar.",
+      "note": "Eigene Bot-Abwehr auf der Karriereseite — nicht automatisch prüfbar, manuell nachsehen."
+    },
+    {
+      "url": "https://careers.greltis-cortex.example.com/ai-consultant-junior",
+      "company": "Greltis Cortex",
+      "title": "AI Consultant (Junior)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-02",
+      "fitScore": 63,
+      "location": "Remote (DE/AT)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (AI Consultant (Junior))\n- Karriereseite mit eigener Bot-Abwehr — Live-Status nicht automatisch bestätigbar.",
+      "note": "Eigene Bot-Abwehr auf der Karriereseite — nicht automatisch prüfbar, manuell nachsehen."
+    },
+    {
+      "url": "https://careers.hovanet-automations.example.org/ai-integration-engineer-m-w-d",
+      "company": "Hovanet Automations",
+      "title": "AI Integration Engineer (m/w/d)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-03",
+      "fitScore": 71,
+      "location": "100 % Remote (Deutschland)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (AI Integration Engineer (m/w/d))\n- Karriereseite mit eigener Bot-Abwehr — Live-Status nicht automatisch bestätigbar.",
+      "note": "Eigene Bot-Abwehr auf der Karriereseite — nicht automatisch prüfbar, manuell nachsehen."
+    },
+    {
+      "url": "https://careers.iskaria-analytics.example.org/junior-ai-engineer-m-w-d",
+      "company": "Iskaria Analytics",
+      "title": "Junior AI Engineer (m/w/d)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-04",
+      "fitScore": 48,
+      "location": "Remote (EU/DE)",
+      "dateConfirmed": true,
+      "date": "2025-10-24",
+      "scoredBy": "opus-deepcheck",
+      "livenessConfirmed": true,
+      "locationConfirmed": true,
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Arbeitgeber geprüft, unkritisch (Fakt).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: Junior AI Engineer (m/w/d) — Iskaria Analytics (DEMO, fiktiv)\n\n**Verdikt: PRÜFLISTE (Fit 48/100).** Remote-DE, unbefristet — KI-Anteil der Rolle aber nur ~39 %.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- Fit unter der Match-Schwelle 50 — Grenzfall, deine Entscheidung.",
+      "note": "Voll geprüft: unter der Match-Schwelle 50 — Grenzfall für dich."
+    },
+    {
+      "url": "https://talentwall.example.net/job/10006-machine-learning-engineer-llm",
+      "company": "Jorlune Flows",
+      "title": "Machine Learning Engineer (LLM)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-05",
+      "fitScore": 67,
+      "location": "Remote (EU/DE)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (Machine Learning Engineer (LLM))\n- Nur über ein Botwall-Board sichtbar — kanonische Arbeitgeber-Anzeige nicht gefunden.",
+      "note": "Nur über Botwall-Board sichtbar; kanonischer ATS-Link fehlt — selbst nachsehen (🔍-Weg)."
+    },
+    {
+      "url": "https://careers.kravix-technologies.example.org/ai-developer-m-w-d",
+      "company": "Kravix Technologies",
+      "title": "AI Developer (m/w/d)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-06",
+      "fitScore": 52,
+      "location": "100 % Remote (Deutschland)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (AI Developer (m/w/d))\n- Karriereseite mit eigener Bot-Abwehr — Live-Status nicht automatisch bestätigbar.",
+      "note": "Eigene Bot-Abwehr auf der Karriereseite — nicht automatisch prüfbar, manuell nachsehen."
+    },
+    {
+      "url": "https://careers.loxbury-software.example.com/ai-engineer-m-w-d",
+      "company": "Loxbury Software",
+      "title": "AI Engineer (m/w/d)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "fitScore": 60,
+      "location": "Remote (DE)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (AI Engineer (m/w/d))\n- Karriereseite mit eigener Bot-Abwehr — Live-Status nicht automatisch bestätigbar.",
+      "note": "Eigene Bot-Abwehr auf der Karriereseite — nicht automatisch prüfbar, manuell nachsehen."
+    },
+    {
+      "url": "https://careers.meranthe-labs.example.org/ai-automation-specialist-m-w-d",
+      "company": "Meranthe Labs",
+      "title": "AI Automation Specialist (m/w/d)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-01",
+      "fitScore": 48,
+      "location": "100 % Remote (Deutschland)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (AI Automation Specialist (m/w/d))\n- Karriereseite mit eigener Bot-Abwehr — Live-Status nicht automatisch bestätigbar.",
+      "note": "Eigene Bot-Abwehr auf der Karriereseite — nicht automatisch prüfbar, manuell nachsehen."
+    },
+    {
+      "url": "https://careers.nybris-ai.example.org/machine-learning-engineer-llm",
+      "company": "Nybris AI",
+      "title": "Machine Learning Engineer (LLM)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-02",
+      "fitScore": 42,
+      "location": "100 % Remote (Deutschland)",
+      "dateConfirmed": true,
+      "date": "2025-10-25",
+      "scoredBy": "opus-deepcheck",
+      "livenessConfirmed": true,
+      "locationConfirmed": true,
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Arbeitgeber geprüft, unkritisch (Fakt).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: Machine Learning Engineer (LLM) — Nybris AI (DEMO, fiktiv)\n\n**Verdikt: PRÜFLISTE (Fit 42/100).** Remote-DE, unbefristet — KI-Anteil der Rolle aber nur ~31 %.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- Fit unter der Match-Schwelle 50 — Grenzfall, deine Entscheidung.",
+      "note": "Voll geprüft: unter der Match-Schwelle 50 — Grenzfall für dich."
+    },
+    {
+      "url": "https://jobsuche-aggregator.example.net/job/10011-ai-automation-engineer",
+      "company": "Palverio Systems",
+      "title": "AI Automation Engineer",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-03",
+      "fitScore": 62,
+      "location": "Remote (EU/DE)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (AI Automation Engineer)\n- Nur über ein Botwall-Board sichtbar — kanonische Arbeitgeber-Anzeige nicht gefunden.",
+      "note": "Nur über Botwall-Board sichtbar; kanonischer ATS-Link fehlt — selbst nachsehen (🔍-Weg)."
+    },
+    {
+      "url": "https://careers.quorvex-digital.example.org/ai-developer-m-w-d",
+      "company": "Quorvex Digital",
+      "title": "AI Developer (m/w/d)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-04",
+      "fitScore": 61,
+      "location": "Remote (DE)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (AI Developer (m/w/d))\n- Karriereseite mit eigener Bot-Abwehr — Live-Status nicht automatisch bestätigbar.",
+      "note": "Eigene Bot-Abwehr auf der Karriereseite — nicht automatisch prüfbar, manuell nachsehen."
+    },
+    {
+      "url": "https://careers.rendalia-dynamics.example.org/ai-platform-engineer",
+      "company": "Rendalia Dynamics",
+      "title": "AI Platform Engineer",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-05",
+      "lastChanged": "2025-11-05",
+      "fitScore": 57,
+      "location": "Remote (DE/AT)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (AI Platform Engineer)\n- Karriereseite mit eigener Bot-Abwehr — Live-Status nicht automatisch bestätigbar.",
+      "note": "Eigene Bot-Abwehr auf der Karriereseite — nicht automatisch prüfbar, manuell nachsehen."
+    },
+    {
+      "url": "https://careers.solvexo-works.example.org/machine-learning-engineer-llm",
+      "company": "Solvexo Works",
+      "title": "Machine Learning Engineer (LLM)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-05",
+      "lastChanged": "2025-11-06",
+      "fitScore": 70,
+      "location": "Remote (DE)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (Machine Learning Engineer (LLM))\n- Karriereseite mit eigener Bot-Abwehr — Live-Status nicht automatisch bestätigbar.",
+      "note": "Eigene Bot-Abwehr auf der Karriereseite — nicht automatisch prüfbar, manuell nachsehen."
+    },
+    {
+      "url": "https://careers.tarnwick-cortex.example.org/prompt-engineer-m-w-d",
+      "company": "Tarnwick Cortex",
+      "title": "Prompt Engineer (m/w/d)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "fitScore": 44,
+      "location": "Remote (DE)",
+      "dateConfirmed": true,
+      "date": "2025-10-24",
+      "scoredBy": "opus-deepcheck",
+      "livenessConfirmed": true,
+      "locationConfirmed": true,
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Arbeitgeber geprüft, unkritisch (Fakt).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: Prompt Engineer (m/w/d) — Tarnwick Cortex (DEMO, fiktiv)\n\n**Verdikt: PRÜFLISTE (Fit 44/100).** Remote-DE, unbefristet — KI-Anteil der Rolle aber nur ~31 %.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- Fit unter der Match-Schwelle 50 — Grenzfall, deine Entscheidung.",
+      "note": "Voll geprüft: unter der Match-Schwelle 50 — Grenzfall für dich."
+    },
+    {
+      "url": "https://talentwall.example.net/job/10016-machine-learning-engineer-llm",
+      "company": "Umbravent Automations",
+      "title": "Machine Learning Engineer (LLM)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-01",
+      "fitScore": 66,
+      "location": "Remote (DE)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (Machine Learning Engineer (LLM))\n- Nur über ein Botwall-Board sichtbar — kanonische Arbeitgeber-Anzeige nicht gefunden.",
+      "note": "Nur über Botwall-Board sichtbar; kanonischer ATS-Link fehlt — selbst nachsehen (🔍-Weg)."
+    },
+    {
+      "url": "https://careers.vexoria-analytics.example.org/llm-engineer-m-w-d",
+      "company": "Vexoria Analytics",
+      "title": "LLM Engineer (m/w/d)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-02",
+      "fitScore": 67,
+      "location": "Remote (DE)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (LLM Engineer (m/w/d))\n- Karriereseite mit eigener Bot-Abwehr — Live-Status nicht automatisch bestätigbar.",
+      "note": "Eigene Bot-Abwehr auf der Karriereseite — nicht automatisch prüfbar, manuell nachsehen."
+    },
+    {
+      "url": "https://careers.wandrel-flows.example.org/ai-consultant-junior",
+      "company": "Wandrel Flows",
+      "title": "AI Consultant (Junior)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-03",
+      "fitScore": 67,
+      "location": "100 % Remote (Deutschland)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (AI Consultant (Junior))\n- Karriereseite mit eigener Bot-Abwehr — Live-Status nicht automatisch bestätigbar.",
+      "note": "Eigene Bot-Abwehr auf der Karriereseite — nicht automatisch prüfbar, manuell nachsehen."
+    },
+    {
+      "url": "https://careers.xelora-technologies.example.org/machine-learning-engineer-llm",
+      "company": "Xelora Technologies",
+      "title": "Machine Learning Engineer (LLM)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-04",
+      "lastChanged": "2025-11-04",
+      "fitScore": 66,
+      "location": "100 % Remote (Deutschland)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (Machine Learning Engineer (LLM))\n- Karriereseite mit eigener Bot-Abwehr — Live-Status nicht automatisch bestätigbar.",
+      "note": "Eigene Bot-Abwehr auf der Karriereseite — nicht automatisch prüfbar, manuell nachsehen."
+    },
+    {
+      "url": "https://careers.yttova-software.example.org/ai-automation-specialist-m-w-d",
+      "company": "Yttova Software",
+      "title": "AI Automation Specialist (m/w/d)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-05",
+      "lastChanged": "2025-11-05",
+      "fitScore": 48,
+      "location": "Remote (DE/AT)",
+      "dateConfirmed": true,
+      "date": "2025-10-18",
+      "scoredBy": "opus-deepcheck",
+      "livenessConfirmed": true,
+      "locationConfirmed": true,
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Arbeitgeber geprüft, unkritisch (Fakt).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: AI Automation Specialist (m/w/d) — Yttova Software (DEMO, fiktiv)\n\n**Verdikt: PRÜFLISTE (Fit 48/100).** Remote-DE, unbefristet — KI-Anteil der Rolle aber nur ~34 %.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- Fit unter der Match-Schwelle 50 — Grenzfall, deine Entscheidung.",
+      "note": "Voll geprüft: unter der Match-Schwelle 50 — Grenzfall für dich."
+    },
+    {
+      "url": "https://jobsuche-aggregator.example.net/job/10021-junior-ai-engineer-m-w-d",
+      "company": "Zorbec Labs",
+      "title": "Junior AI Engineer (m/w/d)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-05",
+      "lastChanged": "2025-11-06",
+      "fitScore": 62,
+      "location": "Remote (DE)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (Junior AI Engineer (m/w/d))\n- Nur über ein Botwall-Board sichtbar — kanonische Arbeitgeber-Anzeige nicht gefunden.",
+      "note": "Nur über Botwall-Board sichtbar; kanonischer ATS-Link fehlt — selbst nachsehen (🔍-Weg)."
+    },
+    {
+      "url": "https://careers.avantel-ai.example.com/conversational-ai-engineer",
+      "company": "Avantel AI",
+      "title": "Conversational AI Engineer",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "fitScore": 72,
+      "location": "Remote (DE/AT)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (Conversational AI Engineer)\n- Karriereseite mit eigener Bot-Abwehr — Live-Status nicht automatisch bestätigbar.",
+      "note": "Eigene Bot-Abwehr auf der Karriereseite — nicht automatisch prüfbar, manuell nachsehen."
+    },
+    {
+      "url": "https://careers.blixard-systems.example.org/ki-entwickler-m-w-d",
+      "company": "Blixard Systems",
+      "title": "KI-Entwickler (m/w/d)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-01",
+      "fitScore": 55,
+      "location": "Remote (DE)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (KI-Entwickler (m/w/d))\n- Karriereseite mit eigener Bot-Abwehr — Live-Status nicht automatisch bestätigbar.",
+      "note": "Eigene Bot-Abwehr auf der Karriereseite — nicht automatisch prüfbar, manuell nachsehen."
+    },
+    {
+      "url": "https://careers.cendris-digital.example.org/ai-automation-engineer",
+      "company": "Cendris Digital",
+      "title": "AI Automation Engineer",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-02",
+      "fitScore": 62,
+      "location": "Remote (EU/DE)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (AI Automation Engineer)\n- Karriereseite mit eigener Bot-Abwehr — Live-Status nicht automatisch bestätigbar.",
+      "note": "Eigene Bot-Abwehr auf der Karriereseite — nicht automatisch prüfbar, manuell nachsehen."
+    },
+    {
+      "url": "https://careers.doviqua-dynamics.example.com/nlp-engineer-m-w-d",
+      "company": "Doviqua Dynamics",
+      "title": "NLP Engineer (m/w/d)",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-03",
+      "fitScore": 42,
+      "location": "Remote (EU/DE)",
+      "dateConfirmed": true,
+      "date": "2025-10-27",
+      "scoredBy": "opus-deepcheck",
+      "livenessConfirmed": true,
+      "locationConfirmed": true,
+      "criteriaConfirmed": true,
+      "criteriaEvidence": "Arbeitgeber geprüft, unkritisch (Fakt).",
+      "sweepStatus": "LIVE",
+      "sweepChecked": "2025-11-06",
+      "dossier": "## Stelle: NLP Engineer (m/w/d) — Doviqua Dynamics (DEMO, fiktiv)\n\n**Verdikt: PRÜFLISTE (Fit 42/100).** Remote-DE, unbefristet — KI-Anteil der Rolle aber nur ~31 %.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- Fit unter der Match-Schwelle 50 — Grenzfall, deine Entscheidung.",
+      "note": "Voll geprüft: unter der Match-Schwelle 50 — Grenzfall für dich."
+    },
+    {
+      "url": "https://talentwall.example.net/job/10026-ai-solutions-engineer",
+      "company": "Elyvane Works",
+      "title": "AI Solutions Engineer",
+      "status": "unverified-needs-manual-check",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-04",
+      "fitScore": 60,
+      "location": "Remote (DE/AT)",
+      "scoredBy": "sonnet-kurzcheck",
+      "livenessConfirmed": false,
+      "sweepStatus": "AMBIG",
+      "sweepChecked": "2025-11-06",
+      "dossier": "Kurzcheck (unverifiziert, Bewertung von Sonnet):\n- Rolle passt zum Profil (AI Solutions Engineer)\n- Nur über ein Botwall-Board sichtbar — kanonische Arbeitgeber-Anzeige nicht gefunden.",
+      "note": "Nur über Botwall-Board sichtbar; kanonischer ATS-Link fehlt — selbst nachsehen (🔍-Weg)."
+    },
+    {
+      "url": "https://careers.fondris-cortex.example.com/prompt-engineer-m-w-d",
+      "company": "Fondris Cortex",
+      "title": "Prompt Engineer (m/w/d)",
+      "status": "closed-dead",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-04",
+      "fitScore": 70,
+      "note": "Sweep: HTTP 404 — Anzeige offline."
+    },
+    {
+      "url": "https://careers.gravonix-automations.example.com/ai-automation-engineer",
+      "company": "Gravonix Automations",
+      "title": "AI Automation Engineer",
+      "status": "closed-soft-dead",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-05",
+      "fitScore": 61,
+      "note": "Sweep: leitet auf 'Position besetzt' um.",
+      "sweptFrom": "unverified"
+    },
+    {
+      "url": "https://careers.helvory-analytics.example.org/ai-platform-engineer",
+      "company": "Helvory Analytics",
+      "title": "AI Platform Engineer",
+      "status": "closed-user-dismissed",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-04",
+      "fitScore": 54,
+      "userAction": "dismissed",
+      "note": "[Du, 2025-11-04] verworfen."
+    },
+    {
+      "url": "https://careers.indravo-flows.example.org/junior-ai-engineer-m-w-d",
+      "company": "Indravo Flows",
+      "title": "Junior AI Engineer (m/w/d)",
+      "status": "closed-dead",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-06",
+      "fitScore": 64,
+      "note": "Sweep: HTTP 410 — Anzeige offline."
+    },
+    {
+      "url": "https://careers.jexbourne-technologies.example.com/ai-platform-engineer",
+      "company": "Jexbourne Technologies",
+      "title": "AI Platform Engineer",
+      "status": "closed-user-checked",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-04",
+      "fitScore": 59,
+      "userAction": "checked",
+      "note": "[Du, 2025-11-04] passt nicht, andere Ausrichtung."
+    },
+    {
+      "url": "https://careers.kynareth-software.example.org/junior-ai-engineer-m-w-d",
+      "company": "Kynareth Software",
+      "title": "Junior AI Engineer (m/w/d)",
+      "status": "closed-soft-dead",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "fitScore": 59,
+      "note": "Sweep: leitet auf 'Position besetzt' um.",
+      "sweptFrom": "unverified"
+    },
+    {
+      "url": "https://careers.lumavox-labs.example.com/ai-automation-specialist-m-w-d",
+      "company": "Lumavox Labs",
+      "title": "AI Automation Specialist (m/w/d)",
+      "status": "closed-user-applied",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-06",
+      "fitScore": 55,
+      "userAction": "applied",
+      "applied": "2025-11-06",
+      "note": "[Du, 2025-11-06] beworben."
+    },
+    {
+      "url": "https://careers.ostreon-ai.example.com/ai-automation-engineer",
+      "company": "Ostreon AI",
+      "title": "AI Automation Engineer",
+      "status": "closed-dead",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-01",
+      "fitScore": 61,
+      "note": "Sweep: HTTP 404 — Anzeige offline."
+    },
+    {
+      "url": "https://careers.zephlox-systems.example.org/machine-learning-engineer-llm",
+      "company": "Zephlox Systems",
+      "title": "Machine Learning Engineer (LLM)",
+      "status": "closed-soft-dead",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-02",
+      "fitScore": 69,
+      "note": "Sweep: leitet auf 'Position besetzt' um."
+    },
+    {
+      "url": "https://careers.marnovo-digital.example.org/junior-ai-engineer-m-w-d",
+      "company": "Marnovo Digital",
+      "title": "Junior AI Engineer (m/w/d)",
+      "status": "closed-user-dismissed",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-04",
+      "fitScore": 65,
+      "userAction": "dismissed",
+      "note": "[Du, 2025-11-04] verworfen."
+    },
+    {
+      "url": "https://careers.kelvara-dynamics.example.com/llm-engineer-m-w-d",
+      "company": "Kelvara Dynamics",
+      "title": "LLM Engineer (m/w/d)",
+      "status": "closed-dead",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-03",
+      "fitScore": 60,
+      "note": "Sweep: HTTP 410 — Anzeige offline."
+    },
+    {
+      "url": "https://careers.tovelin-works.example.org/conversational-ai-engineer",
+      "company": "Tovelin Works",
+      "title": "Conversational AI Engineer",
+      "status": "closed-user-checked",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-05",
+      "fitScore": 53,
+      "userAction": "checked",
+      "note": "[Du, 2025-11-05] passt nicht, andere Ausrichtung."
+    },
+    {
+      "url": "https://careers.braximo-cortex.example.com/ai-engineer-m-w-d",
+      "company": "Braximo Cortex",
+      "title": "AI Engineer (m/w/d)",
+      "status": "closed-soft-dead",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-04",
+      "fitScore": 61,
+      "note": "Sweep: leitet auf 'Position besetzt' um."
+    },
+    {
+      "url": "https://careers.quenvor-automations.example.org/ai-platform-engineer",
+      "company": "Quenvor Automations",
+      "title": "AI Platform Engineer",
+      "status": "closed-user-applied",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-06",
+      "fitScore": 72,
+      "userAction": "applied",
+      "applied": "2025-11-06",
+      "note": "[Du, 2025-11-06] beworben."
+    },
+    {
+      "url": "https://careers.sarnexis-analytics.example.com/prompt-engineer-m-w-d",
+      "company": "Sarnexis Analytics",
+      "title": "Prompt Engineer (m/w/d)",
+      "status": "closed-dead",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-05",
+      "fitScore": 63,
+      "note": "Sweep: HTTP 404 — Anzeige offline."
+    },
+    {
+      "url": "https://careers.voltreau-flows.example.com/machine-learning-engineer-hamburg-on-site",
+      "company": "Voltreau Flows",
+      "title": "Machine Learning Engineer (Hamburg (On-site))",
+      "status": "excluded-location-Hamburg",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-03",
+      "note": "Standort Hamburg mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.ondavia-technologies.example.com/lead-ai-engineer",
+      "company": "Ondavia Technologies",
+      "title": "Lead AI Engineer",
+      "status": "excluded-title:Lead",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Titel enthält Lead — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.yrixis-software.example.org/principal-ai-automation-engineer",
+      "company": "Yrixis Software",
+      "title": "Principal AI Automation Engineer",
+      "status": "excluded-title:Principal",
+      "firstSeen": "2025-11-04",
+      "lastChanged": "2025-11-05",
+      "note": "Tier-0: Titel enthält Principal — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.pembero-labs.example.com/staff-ai-automation-engineer",
+      "company": "Pembero Labs",
+      "title": "Staff AI Automation Engineer",
+      "status": "excluded-title:Staff",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-06",
+      "note": "Tier-0: Titel enthält Staff — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.crelith-ai.example.com/machine-learning-engineer-frankfurt-hybrid",
+      "company": "Crelith AI",
+      "title": "Machine Learning Engineer (Frankfurt (hybrid))",
+      "status": "excluded-location-Frankfurt",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Standort Frankfurt mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.wovance-systems.example.org/werkstudent-llm-engineer",
+      "company": "Wovance Systems",
+      "title": "Werkstudent LLM Engineer",
+      "status": "excluded-contract:Werkstudent",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-01",
+      "note": "Tier-0: Werkstudentenstelle — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.trilune-digital.example.org/praktikum-llm-engineer",
+      "company": "Trilune Digital",
+      "title": "Praktikum LLM Engineer",
+      "status": "excluded-contract:Praktikum",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-02",
+      "note": "Tier-0: Praktikum — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.norvexa-dynamics.example.com/ki-entwickler-freelance",
+      "company": "Norvexa Dynamics",
+      "title": "KI-Entwickler (Freelance)",
+      "status": "excluded-contract:Freelance",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-03",
+      "note": "Tier-0: Freelance/Honorarbasis — keine Festanstellung."
+    },
+    {
+      "url": "https://careers.baxenfeld-works.example.org/machine-learning-engineer-berlin-4-tage-pr-senz",
+      "company": "Baxenfeld Works",
+      "title": "Machine Learning Engineer (Berlin (4 Tage Präsenz))",
+      "status": "excluded-location-Berlin",
+      "firstSeen": "2025-11-04",
+      "lastChanged": "2025-11-04",
+      "note": "Standort Berlin mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.delarq-cortex.example.org/ai-engineer",
+      "company": "Delarq Cortex",
+      "title": "AI Engineer",
+      "status": "excluded-duplicate",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-05",
+      "note": "Repost der gleichen Anzeige unter neuer Board-ID — als Dublette gefaltet."
+    },
+    {
+      "url": "https://careers.fivora-automations.example.com/ai-sales-development-representative",
+      "company": "Fivora Automations",
+      "title": "AI Sales Development Representative",
+      "status": "excluded-t1-role:not-ai",
+      "firstSeen": "2025-11-04",
+      "lastChanged": "2025-11-06",
+      "note": "Tier-1: Rolle primär Vertrieb, keine AI-IC-Rolle."
+    },
+    {
+      "url": "https://careers.greltis-analytics.example.org/ai-product-marketing-manager",
+      "company": "Greltis Analytics",
+      "title": "AI Product Marketing Manager",
+      "status": "excluded-role-offrole",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Tier-1: Rolle primär Marketing/Produkt, keine AI-Engineering-Rolle."
+    },
+    {
+      "url": "https://careers.hovanet-flows.example.org/machine-learning-engineer-berlin-4-tage-pr-senz",
+      "company": "Hovanet Flows",
+      "title": "Machine Learning Engineer (Berlin (4 Tage Präsenz))",
+      "status": "excluded-location-Berlin",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-01",
+      "note": "Standort Berlin mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.iskaria-technologies.example.com/ai-engineer-relocation-eu",
+      "company": "Iskaria Technologies",
+      "title": "AI Engineer — relocation EU",
+      "status": "excluded-t1-employer:anonymous",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-02",
+      "note": "Tier-1: anonymer Vermittler/Relocation-Intermediär."
+    },
+    {
+      "url": "https://careers.jorlune-software.example.com/senior-llm-engineer",
+      "company": "Jorlune Software",
+      "title": "Senior LLM Engineer",
+      "status": "excluded-title:Senior",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-03",
+      "note": "Tier-0: Titel enthält Senior — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.kravix-labs.example.org/lead-ki-entwickler",
+      "company": "Kravix Labs",
+      "title": "Lead KI-Entwickler",
+      "status": "excluded-title:Lead",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Titel enthält Lead — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.loxbury-ai.example.com/ki-entwickler-frankfurt-hybrid",
+      "company": "Loxbury AI",
+      "title": "KI-Entwickler (Frankfurt (hybrid))",
+      "status": "excluded-location-Frankfurt",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-05",
+      "note": "Standort Frankfurt mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.meranthe-systems.example.com/staff-ai-consultant",
+      "company": "Meranthe Systems",
+      "title": "Staff AI Consultant",
+      "status": "excluded-title:Staff",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-06",
+      "note": "Tier-0: Titel enthält Staff — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.nybris-digital.example.com/head-of-ai-ai-consultant",
+      "company": "Nybris Digital",
+      "title": "Head of AI (AI Consultant)",
+      "status": "excluded-title:Head",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Tier-0: 'Head of' — Führungsrolle über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.palverio-dynamics.example.org/werkstudent-ai-engineer",
+      "company": "Palverio Dynamics",
+      "title": "Werkstudent AI Engineer",
+      "status": "excluded-contract:Werkstudent",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-01",
+      "note": "Tier-0: Werkstudentenstelle — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.quorvex-works.example.org/machine-learning-engineer-m-nchen-on-site",
+      "company": "Quorvex Works",
+      "title": "Machine Learning Engineer (München (On-site))",
+      "status": "excluded-location-München",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-02",
+      "note": "Standort München mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.rendalia-cortex.example.org/ki-entwickler-freelance",
+      "company": "Rendalia Cortex",
+      "title": "KI-Entwickler (Freelance)",
+      "status": "excluded-contract:Freelance",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-03",
+      "note": "Tier-0: Freelance/Honorarbasis — keine Festanstellung."
+    },
+    {
+      "url": "https://careers.solvexo-automations.example.org/llm-engineer",
+      "company": "Solvexo Automations",
+      "title": "LLM Engineer",
+      "status": "excluded-employer",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Arbeitgeber steht auf der privaten Ausschlussliste (im Bundle, nicht öffentlich)."
+    },
+    {
+      "url": "https://careers.tarnwick-analytics.example.com/ai-engineer",
+      "company": "Tarnwick Analytics",
+      "title": "AI Engineer",
+      "status": "excluded-duplicate",
+      "firstSeen": "2025-11-04",
+      "lastChanged": "2025-11-05",
+      "note": "Repost der gleichen Anzeige unter neuer Board-ID — als Dublette gefaltet."
+    },
+    {
+      "url": "https://careers.umbravent-flows.example.org/machine-learning-engineer-berlin-4-tage-pr-senz",
+      "company": "Umbravent Flows",
+      "title": "Machine Learning Engineer (Berlin (4 Tage Präsenz))",
+      "status": "excluded-location-Berlin",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-06",
+      "note": "Standort Berlin mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.vexoria-technologies.example.com/ai-product-marketing-manager",
+      "company": "Vexoria Technologies",
+      "title": "AI Product Marketing Manager",
+      "status": "excluded-role-offrole",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Tier-1: Rolle primär Marketing/Produkt, keine AI-Engineering-Rolle."
+    },
+    {
+      "url": "https://careers.wandrel-software.example.com/ki-trainer-dozent-m-w-d",
+      "company": "Wandrel Software",
+      "title": "KI-Trainer / Dozent (m/w/d)",
+      "status": "excluded-role-training",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-01",
+      "note": "Rolle ist Bildungsanbieter/Dozent, keine AI-Engineering-Rolle."
+    },
+    {
+      "url": "https://careers.xelora-labs.example.org/ai-engineer-relocation-eu",
+      "company": "Xelora Labs",
+      "title": "AI Engineer — relocation EU",
+      "status": "excluded-t1-employer:anonymous",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-02",
+      "note": "Tier-1: anonymer Vermittler/Relocation-Intermediär."
+    },
+    {
+      "url": "https://careers.yttova-ai.example.org/ai-engineer-m-nchen-on-site",
+      "company": "Yttova AI",
+      "title": "AI Engineer (München (On-site))",
+      "status": "excluded-location-München",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-03",
+      "note": "Standort München mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.zorbec-systems.example.com/lead-llm-engineer",
+      "company": "Zorbec Systems",
+      "title": "Lead LLM Engineer",
+      "status": "excluded-title:Lead",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Titel enthält Lead — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.avantel-digital.example.org/principal-ai-automation-engineer",
+      "company": "Avantel Digital",
+      "title": "Principal AI Automation Engineer",
+      "status": "excluded-title:Principal",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-05",
+      "note": "Tier-0: Titel enthält Principal — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.blixard-dynamics.example.com/staff-llm-engineer",
+      "company": "Blixard Dynamics",
+      "title": "Staff LLM Engineer",
+      "status": "excluded-title:Staff",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-06",
+      "note": "Tier-0: Titel enthält Staff — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.cendris-works.example.org/ai-engineer-frankfurt-hybrid",
+      "company": "Cendris Works",
+      "title": "AI Engineer (Frankfurt (hybrid))",
+      "status": "excluded-location-Frankfurt",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Standort Frankfurt mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.doviqua-cortex.example.com/werkstudent-ki-entwickler",
+      "company": "Doviqua Cortex",
+      "title": "Werkstudent KI-Entwickler",
+      "status": "excluded-contract:Werkstudent",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-01",
+      "note": "Tier-0: Werkstudentenstelle — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.elyvane-automations.example.org/praktikum-llm-engineer",
+      "company": "Elyvane Automations",
+      "title": "Praktikum LLM Engineer",
+      "status": "excluded-contract:Praktikum",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-02",
+      "note": "Tier-0: Praktikum — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.fondris-analytics.example.org/llm-engineer-freelance",
+      "company": "Fondris Analytics",
+      "title": "LLM Engineer (Freelance)",
+      "status": "excluded-contract:Freelance",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-03",
+      "note": "Tier-0: Freelance/Honorarbasis — keine Festanstellung."
+    },
+    {
+      "url": "https://careers.gravonix-flows.example.com/ki-entwickler-hamburg-on-site",
+      "company": "Gravonix Flows",
+      "title": "KI-Entwickler (Hamburg (On-site))",
+      "status": "excluded-location-Hamburg",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-04",
+      "note": "Standort Hamburg mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.helvory-technologies.example.com/ai-consultant",
+      "company": "Helvory Technologies",
+      "title": "AI Consultant",
+      "status": "excluded-duplicate",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-05",
+      "note": "Repost der gleichen Anzeige unter neuer Board-ID — als Dublette gefaltet."
+    },
+    {
+      "url": "https://careers.indravo-software.example.com/ai-sales-development-representative",
+      "company": "Indravo Software",
+      "title": "AI Sales Development Representative",
+      "status": "excluded-t1-role:not-ai",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-06",
+      "note": "Tier-1: Rolle primär Vertrieb, keine AI-IC-Rolle."
+    },
+    {
+      "url": "https://careers.jexbourne-labs.example.com/ai-product-marketing-manager",
+      "company": "Jexbourne Labs",
+      "title": "AI Product Marketing Manager",
+      "status": "excluded-role-offrole",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Tier-1: Rolle primär Marketing/Produkt, keine AI-Engineering-Rolle."
+    },
+    {
+      "url": "https://careers.kynareth-ai.example.org/ki-entwickler-berlin-4-tage-pr-senz",
+      "company": "Kynareth AI",
+      "title": "KI-Entwickler (Berlin (4 Tage Präsenz))",
+      "status": "excluded-location-Berlin",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-01",
+      "note": "Standort Berlin mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.lumavox-systems.example.org/ai-engineer-relocation-eu",
+      "company": "Lumavox Systems",
+      "title": "AI Engineer — relocation EU",
+      "status": "excluded-t1-employer:anonymous",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-02",
+      "note": "Tier-1: anonymer Vermittler/Relocation-Intermediär."
+    },
+    {
+      "url": "https://careers.ostreon-digital.example.org/senior-ai-consultant",
+      "company": "Ostreon Digital",
+      "title": "Senior AI Consultant",
+      "status": "excluded-title:Senior",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-03",
+      "note": "Tier-0: Titel enthält Senior — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.zephlox-dynamics.example.com/lead-llm-engineer",
+      "company": "Zephlox Dynamics",
+      "title": "Lead LLM Engineer",
+      "status": "excluded-title:Lead",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Titel enthält Lead — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.marnovo-works.example.org/ki-entwickler-hamburg-on-site",
+      "company": "Marnovo Works",
+      "title": "KI-Entwickler (Hamburg (On-site))",
+      "status": "excluded-location-Hamburg",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-05",
+      "note": "Standort Hamburg mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.kelvara-cortex.example.com/staff-ai-engineer",
+      "company": "Kelvara Cortex",
+      "title": "Staff AI Engineer",
+      "status": "excluded-title:Staff",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-06",
+      "note": "Tier-0: Titel enthält Staff — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.tovelin-automations.example.org/head-of-ai-ai-automation-engineer",
+      "company": "Tovelin Automations",
+      "title": "Head of AI (AI Automation Engineer)",
+      "status": "excluded-title:Head",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Tier-0: 'Head of' — Führungsrolle über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.braximo-analytics.example.org/werkstudent-llm-engineer",
+      "company": "Braximo Analytics",
+      "title": "Werkstudent LLM Engineer",
+      "status": "excluded-contract:Werkstudent",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-01",
+      "note": "Tier-0: Werkstudentenstelle — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.quenvor-flows.example.org/ki-entwickler-stuttgart-pr-senz",
+      "company": "Quenvor Flows",
+      "title": "KI-Entwickler (Stuttgart (Präsenz))",
+      "status": "excluded-location-Stuttgart",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-02",
+      "note": "Standort Stuttgart mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.sarnexis-technologies.example.org/llm-engineer-freelance",
+      "company": "Sarnexis Technologies",
+      "title": "LLM Engineer (Freelance)",
+      "status": "excluded-contract:Freelance",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-03",
+      "note": "Tier-0: Freelance/Honorarbasis — keine Festanstellung."
+    },
+    {
+      "url": "https://careers.voltreau-software.example.org/ai-engineer",
+      "company": "Voltreau Software",
+      "title": "AI Engineer",
+      "status": "excluded-employer",
+      "firstSeen": "2025-11-04",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Arbeitgeber steht auf der privaten Ausschlussliste (im Bundle, nicht öffentlich)."
+    },
+    {
+      "url": "https://careers.ondavia-labs.example.com/llm-engineer",
+      "company": "Ondavia Labs",
+      "title": "LLM Engineer",
+      "status": "excluded-duplicate",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-05",
+      "note": "Repost der gleichen Anzeige unter neuer Board-ID — als Dublette gefaltet."
+    },
+    {
+      "url": "https://careers.yrixis-ai.example.org/ki-entwickler-berlin-4-tage-pr-senz",
+      "company": "Yrixis AI",
+      "title": "KI-Entwickler (Berlin (4 Tage Präsenz))",
+      "status": "excluded-location-Berlin",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-06",
+      "note": "Standort Berlin mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.pembero-systems.example.org/ai-product-marketing-manager",
+      "company": "Pembero Systems",
+      "title": "AI Product Marketing Manager",
+      "status": "excluded-role-offrole",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Tier-1: Rolle primär Marketing/Produkt, keine AI-Engineering-Rolle."
+    },
+    {
+      "url": "https://careers.crelith-digital.example.org/ki-trainer-dozent-m-w-d",
+      "company": "Crelith Digital",
+      "title": "KI-Trainer / Dozent (m/w/d)",
+      "status": "excluded-role-training",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-01",
+      "note": "Rolle ist Bildungsanbieter/Dozent, keine AI-Engineering-Rolle."
+    },
+    {
+      "url": "https://careers.wovance-dynamics.example.com/ai-engineer-relocation-eu",
+      "company": "Wovance Dynamics",
+      "title": "AI Engineer — relocation EU",
+      "status": "excluded-t1-employer:anonymous",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-02",
+      "note": "Tier-1: anonymer Vermittler/Relocation-Intermediär."
+    },
+    {
+      "url": "https://careers.trilune-works.example.org/machine-learning-engineer-frankfurt-hybrid",
+      "company": "Trilune Works",
+      "title": "Machine Learning Engineer (Frankfurt (hybrid))",
+      "status": "excluded-location-Frankfurt",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-03",
+      "note": "Standort Frankfurt mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.norvexa-cortex.example.com/lead-ai-automation-engineer",
+      "company": "Norvexa Cortex",
+      "title": "Lead AI Automation Engineer",
+      "status": "excluded-title:Lead",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Titel enthält Lead — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.baxenfeld-automations.example.org/principal-ai-automation-engineer",
+      "company": "Baxenfeld Automations",
+      "title": "Principal AI Automation Engineer",
+      "status": "excluded-title:Principal",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-05",
+      "note": "Tier-0: Titel enthält Principal — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.delarq-analytics.example.com/staff-ki-entwickler",
+      "company": "Delarq Analytics",
+      "title": "Staff KI-Entwickler",
+      "status": "excluded-title:Staff",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-06",
+      "note": "Tier-0: Titel enthält Staff — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.fivora-flows.example.com/ki-entwickler-hamburg-on-site",
+      "company": "Fivora Flows",
+      "title": "KI-Entwickler (Hamburg (On-site))",
+      "status": "excluded-location-Hamburg",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Standort Hamburg mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.greltis-technologies.example.com/werkstudent-ai-automation-engineer",
+      "company": "Greltis Technologies",
+      "title": "Werkstudent AI Automation Engineer",
+      "status": "excluded-contract:Werkstudent",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-01",
+      "note": "Tier-0: Werkstudentenstelle — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.hovanet-software.example.com/praktikum-ai-engineer",
+      "company": "Hovanet Software",
+      "title": "Praktikum AI Engineer",
+      "status": "excluded-contract:Praktikum",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-02",
+      "note": "Tier-0: Praktikum — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.iskaria-labs.example.com/llm-engineer-freelance",
+      "company": "Iskaria Labs",
+      "title": "LLM Engineer (Freelance)",
+      "status": "excluded-contract:Freelance",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-03",
+      "note": "Tier-0: Freelance/Honorarbasis — keine Festanstellung."
+    },
+    {
+      "url": "https://careers.jorlune-ai.example.com/ai-engineer-stuttgart-pr-senz",
+      "company": "Jorlune AI",
+      "title": "AI Engineer (Stuttgart (Präsenz))",
+      "status": "excluded-location-Stuttgart",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-04",
+      "note": "Standort Stuttgart mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.kravix-systems.example.com/ai-consultant",
+      "company": "Kravix Systems",
+      "title": "AI Consultant",
+      "status": "excluded-duplicate",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-05",
+      "note": "Repost der gleichen Anzeige unter neuer Board-ID — als Dublette gefaltet."
+    },
+    {
+      "url": "https://careers.loxbury-digital.example.org/ai-sales-development-representative",
+      "company": "Loxbury Digital",
+      "title": "AI Sales Development Representative",
+      "status": "excluded-t1-role:not-ai",
+      "firstSeen": "2025-11-06",
+      "lastChanged": "2025-11-06",
+      "note": "Tier-1: Rolle primär Vertrieb, keine AI-IC-Rolle."
+    },
+    {
+      "url": "https://careers.meranthe-dynamics.example.org/ai-product-marketing-manager",
+      "company": "Meranthe Dynamics",
+      "title": "AI Product Marketing Manager",
+      "status": "excluded-role-offrole",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Tier-1: Rolle primär Marketing/Produkt, keine AI-Engineering-Rolle."
+    },
+    {
+      "url": "https://careers.nybris-works.example.com/ki-entwickler-hamburg-on-site",
+      "company": "Nybris Works",
+      "title": "KI-Entwickler (Hamburg (On-site))",
+      "status": "excluded-location-Hamburg",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-01",
+      "note": "Standort Hamburg mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.palverio-cortex.example.org/ai-engineer-relocation-eu",
+      "company": "Palverio Cortex",
+      "title": "AI Engineer — relocation EU",
+      "status": "excluded-t1-employer:anonymous",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-02",
+      "note": "Tier-1: anonymer Vermittler/Relocation-Intermediär."
+    },
+    {
+      "url": "https://careers.quorvex-automations.example.org/senior-ai-consultant",
+      "company": "Quorvex Automations",
+      "title": "Senior AI Consultant",
+      "status": "excluded-title:Senior",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-03",
+      "note": "Tier-0: Titel enthält Senior — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.rendalia-analytics.example.com/lead-ai-consultant",
+      "company": "Rendalia Analytics",
+      "title": "Lead AI Consultant",
+      "status": "excluded-title:Lead",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Titel enthält Lead — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.solvexo-flows.example.org/ai-engineer-stuttgart-pr-senz",
+      "company": "Solvexo Flows",
+      "title": "AI Engineer (Stuttgart (Präsenz))",
+      "status": "excluded-location-Stuttgart",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-05",
+      "note": "Standort Stuttgart mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.tarnwick-technologies.example.org/staff-ai-automation-engineer",
+      "company": "Tarnwick Technologies",
+      "title": "Staff AI Automation Engineer",
+      "status": "excluded-title:Staff",
+      "firstSeen": "2025-11-04",
+      "lastChanged": "2025-11-06",
+      "note": "Tier-0: Titel enthält Staff — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.umbravent-software.example.com/head-of-ai-ai-consultant",
+      "company": "Umbravent Software",
+      "title": "Head of AI (AI Consultant)",
+      "status": "excluded-title:Head",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Tier-0: 'Head of' — Führungsrolle über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.vexoria-labs.example.com/werkstudent-ai-engineer",
+      "company": "Vexoria Labs",
+      "title": "Werkstudent AI Engineer",
+      "status": "excluded-contract:Werkstudent",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-01",
+      "note": "Tier-0: Werkstudentenstelle — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.wandrel-ai.example.com/machine-learning-engineer-m-nchen-on-site",
+      "company": "Wandrel AI",
+      "title": "Machine Learning Engineer (München (On-site))",
+      "status": "excluded-location-München",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-02",
+      "note": "Standort München mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.xelora-systems.example.com/ai-consultant-freelance",
+      "company": "Xelora Systems",
+      "title": "AI Consultant (Freelance)",
+      "status": "excluded-contract:Freelance",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-03",
+      "note": "Tier-0: Freelance/Honorarbasis — keine Festanstellung."
+    },
+    {
+      "url": "https://careers.yttova-digital.example.com/ai-automation-engineer",
+      "company": "Yttova Digital",
+      "title": "AI Automation Engineer",
+      "status": "excluded-employer",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Arbeitgeber steht auf der privaten Ausschlussliste (im Bundle, nicht öffentlich)."
+    },
+    {
+      "url": "https://careers.zorbec-dynamics.example.org/ai-consultant",
+      "company": "Zorbec Dynamics",
+      "title": "AI Consultant",
+      "status": "excluded-duplicate",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-05",
+      "note": "Repost der gleichen Anzeige unter neuer Board-ID — als Dublette gefaltet."
+    },
+    {
+      "url": "https://careers.avantel-works.example.org/machine-learning-engineer-berlin-4-tage-pr-senz",
+      "company": "Avantel Works",
+      "title": "Machine Learning Engineer (Berlin (4 Tage Präsenz))",
+      "status": "excluded-location-Berlin",
+      "firstSeen": "2025-11-06",
+      "lastChanged": "2025-11-06",
+      "note": "Standort Berlin mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.blixard-cortex.example.com/ai-product-marketing-manager",
+      "company": "Blixard Cortex",
+      "title": "AI Product Marketing Manager",
+      "status": "excluded-role-offrole",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Tier-1: Rolle primär Marketing/Produkt, keine AI-Engineering-Rolle."
+    },
+    {
+      "url": "https://careers.cendris-automations.example.org/ki-trainer-dozent-m-w-d",
+      "company": "Cendris Automations",
+      "title": "KI-Trainer / Dozent (m/w/d)",
+      "status": "excluded-role-training",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-01",
+      "note": "Rolle ist Bildungsanbieter/Dozent, keine AI-Engineering-Rolle."
+    },
+    {
+      "url": "https://careers.doviqua-analytics.example.org/ai-engineer-relocation-eu",
+      "company": "Doviqua Analytics",
+      "title": "AI Engineer — relocation EU",
+      "status": "excluded-t1-employer:anonymous",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-02",
+      "note": "Tier-1: anonymer Vermittler/Relocation-Intermediär."
+    },
+    {
+      "url": "https://careers.elyvane-flows.example.org/ai-engineer-frankfurt-hybrid",
+      "company": "Elyvane Flows",
+      "title": "AI Engineer (Frankfurt (hybrid))",
+      "status": "excluded-location-Frankfurt",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-03",
+      "note": "Standort Frankfurt mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.fondris-technologies.example.com/lead-ai-automation-engineer",
+      "company": "Fondris Technologies",
+      "title": "Lead AI Automation Engineer",
+      "status": "excluded-title:Lead",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Titel enthält Lead — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.gravonix-software.example.org/principal-llm-engineer",
+      "company": "Gravonix Software",
+      "title": "Principal LLM Engineer",
+      "status": "excluded-title:Principal",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-05",
+      "note": "Tier-0: Titel enthält Principal — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.helvory-labs.example.com/staff-ki-entwickler",
+      "company": "Helvory Labs",
+      "title": "Staff KI-Entwickler",
+      "status": "excluded-title:Staff",
+      "firstSeen": "2025-11-04",
+      "lastChanged": "2025-11-06",
+      "note": "Tier-0: Titel enthält Staff — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.indravo-ai.example.com/ki-entwickler-frankfurt-hybrid",
+      "company": "Indravo AI",
+      "title": "KI-Entwickler (Frankfurt (hybrid))",
+      "status": "excluded-location-Frankfurt",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Standort Frankfurt mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.jexbourne-systems.example.org/werkstudent-ai-automation-engineer",
+      "company": "Jexbourne Systems",
+      "title": "Werkstudent AI Automation Engineer",
+      "status": "excluded-contract:Werkstudent",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-01",
+      "note": "Tier-0: Werkstudentenstelle — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.kynareth-digital.example.com/praktikum-ki-entwickler",
+      "company": "Kynareth Digital",
+      "title": "Praktikum KI-Entwickler",
+      "status": "excluded-contract:Praktikum",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-02",
+      "note": "Tier-0: Praktikum — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.lumavox-dynamics.example.com/ai-consultant-freelance",
+      "company": "Lumavox Dynamics",
+      "title": "AI Consultant (Freelance)",
+      "status": "excluded-contract:Freelance",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-03",
+      "note": "Tier-0: Freelance/Honorarbasis — keine Festanstellung."
+    },
+    {
+      "url": "https://careers.ostreon-works.example.org/ki-entwickler-m-nchen-on-site",
+      "company": "Ostreon Works",
+      "title": "KI-Entwickler (München (On-site))",
+      "status": "excluded-location-München",
+      "firstSeen": "2025-11-04",
+      "lastChanged": "2025-11-04",
+      "note": "Standort München mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.zephlox-cortex.example.com/llm-engineer",
+      "company": "Zephlox Cortex",
+      "title": "LLM Engineer",
+      "status": "excluded-duplicate",
+      "firstSeen": "2025-11-04",
+      "lastChanged": "2025-11-05",
+      "note": "Repost der gleichen Anzeige unter neuer Board-ID — als Dublette gefaltet."
+    },
+    {
+      "url": "https://careers.marnovo-automations.example.org/ai-sales-development-representative",
+      "company": "Marnovo Automations",
+      "title": "AI Sales Development Representative",
+      "status": "excluded-t1-role:not-ai",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-06",
+      "note": "Tier-1: Rolle primär Vertrieb, keine AI-IC-Rolle."
+    },
+    {
+      "url": "https://careers.kelvara-analytics.example.org/ai-product-marketing-manager",
+      "company": "Kelvara Analytics",
+      "title": "AI Product Marketing Manager",
+      "status": "excluded-role-offrole",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Tier-1: Rolle primär Marketing/Produkt, keine AI-Engineering-Rolle."
+    },
+    {
+      "url": "https://careers.tovelin-flows.example.org/ai-engineer-frankfurt-hybrid",
+      "company": "Tovelin Flows",
+      "title": "AI Engineer (Frankfurt (hybrid))",
+      "status": "excluded-location-Frankfurt",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-01",
+      "note": "Standort Frankfurt mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.braximo-technologies.example.com/ai-engineer-relocation-eu",
+      "company": "Braximo Technologies",
+      "title": "AI Engineer — relocation EU",
+      "status": "excluded-t1-employer:anonymous",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-02",
+      "note": "Tier-1: anonymer Vermittler/Relocation-Intermediär."
+    },
+    {
+      "url": "https://careers.quenvor-software.example.com/senior-ai-engineer",
+      "company": "Quenvor Software",
+      "title": "Senior AI Engineer",
+      "status": "excluded-title:Senior",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-03",
+      "note": "Tier-0: Titel enthält Senior — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.sarnexis-labs.example.org/lead-ai-automation-engineer",
+      "company": "Sarnexis Labs",
+      "title": "Lead AI Automation Engineer",
+      "status": "excluded-title:Lead",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Titel enthält Lead — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.voltreau-ai.example.org/ki-entwickler-hamburg-on-site",
+      "company": "Voltreau AI",
+      "title": "KI-Entwickler (Hamburg (On-site))",
+      "status": "excluded-location-Hamburg",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-05",
+      "note": "Standort Hamburg mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.ondavia-systems.example.org/staff-ai-automation-engineer",
+      "company": "Ondavia Systems",
+      "title": "Staff AI Automation Engineer",
+      "status": "excluded-title:Staff",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-06",
+      "note": "Tier-0: Titel enthält Staff — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.yrixis-digital.example.com/head-of-ai-ai-engineer",
+      "company": "Yrixis Digital",
+      "title": "Head of AI (AI Engineer)",
+      "status": "excluded-title:Head",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Tier-0: 'Head of' — Führungsrolle über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.pembero-dynamics.example.com/werkstudent-ai-automation-engineer",
+      "company": "Pembero Dynamics",
+      "title": "Werkstudent AI Automation Engineer",
+      "status": "excluded-contract:Werkstudent",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-01",
+      "note": "Tier-0: Werkstudentenstelle — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.crelith-works.example.org/ai-engineer-berlin-4-tage-pr-senz",
+      "company": "Crelith Works",
+      "title": "AI Engineer (Berlin (4 Tage Präsenz))",
+      "status": "excluded-location-Berlin",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-02",
+      "note": "Standort Berlin mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.wovance-cortex.example.com/ai-automation-engineer-freelance",
+      "company": "Wovance Cortex",
+      "title": "AI Automation Engineer (Freelance)",
+      "status": "excluded-contract:Freelance",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-03",
+      "note": "Tier-0: Freelance/Honorarbasis — keine Festanstellung."
+    },
+    {
+      "url": "https://careers.trilune-automations.example.org/ai-automation-engineer",
+      "company": "Trilune Automations",
+      "title": "AI Automation Engineer",
+      "status": "excluded-employer",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Arbeitgeber steht auf der privaten Ausschlussliste (im Bundle, nicht öffentlich)."
+    },
+    {
+      "url": "https://careers.norvexa-analytics.example.org/ki-entwickler",
+      "company": "Norvexa Analytics",
+      "title": "KI-Entwickler",
+      "status": "excluded-duplicate",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-05",
+      "note": "Repost der gleichen Anzeige unter neuer Board-ID — als Dublette gefaltet."
+    },
+    {
+      "url": "https://careers.baxenfeld-flows.example.org/ai-engineer-hamburg-on-site",
+      "company": "Baxenfeld Flows",
+      "title": "AI Engineer (Hamburg (On-site))",
+      "status": "excluded-location-Hamburg",
+      "firstSeen": "2025-11-06",
+      "lastChanged": "2025-11-06",
+      "note": "Standort Hamburg mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.delarq-technologies.example.org/ai-product-marketing-manager",
+      "company": "Delarq Technologies",
+      "title": "AI Product Marketing Manager",
+      "status": "excluded-role-offrole",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Tier-1: Rolle primär Marketing/Produkt, keine AI-Engineering-Rolle."
+    },
+    {
+      "url": "https://careers.fivora-software.example.org/ki-trainer-dozent-m-w-d",
+      "company": "Fivora Software",
+      "title": "KI-Trainer / Dozent (m/w/d)",
+      "status": "excluded-role-training",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-01",
+      "note": "Rolle ist Bildungsanbieter/Dozent, keine AI-Engineering-Rolle."
+    },
+    {
+      "url": "https://careers.greltis-labs.example.com/ai-engineer-relocation-eu",
+      "company": "Greltis Labs",
+      "title": "AI Engineer — relocation EU",
+      "status": "excluded-t1-employer:anonymous",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-02",
+      "note": "Tier-1: anonymer Vermittler/Relocation-Intermediär."
+    },
+    {
+      "url": "https://careers.hovanet-ai.example.com/machine-learning-engineer-frankfurt-hybrid",
+      "company": "Hovanet AI",
+      "title": "Machine Learning Engineer (Frankfurt (hybrid))",
+      "status": "excluded-location-Frankfurt",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-03",
+      "note": "Standort Frankfurt mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.iskaria-systems.example.org/lead-ai-engineer",
+      "company": "Iskaria Systems",
+      "title": "Lead AI Engineer",
+      "status": "excluded-title:Lead",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Titel enthält Lead — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.jorlune-digital.example.org/principal-ai-engineer",
+      "company": "Jorlune Digital",
+      "title": "Principal AI Engineer",
+      "status": "excluded-title:Principal",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-05",
+      "note": "Tier-0: Titel enthält Principal — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.kravix-dynamics.example.org/staff-llm-engineer",
+      "company": "Kravix Dynamics",
+      "title": "Staff LLM Engineer",
+      "status": "excluded-title:Staff",
+      "firstSeen": "2025-11-05",
+      "lastChanged": "2025-11-06",
+      "note": "Tier-0: Titel enthält Staff — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.loxbury-works.example.org/ai-engineer-hamburg-on-site",
+      "company": "Loxbury Works",
+      "title": "AI Engineer (Hamburg (On-site))",
+      "status": "excluded-location-Hamburg",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Standort Hamburg mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.meranthe-cortex.example.org/werkstudent-llm-engineer",
+      "company": "Meranthe Cortex",
+      "title": "Werkstudent LLM Engineer",
+      "status": "excluded-contract:Werkstudent",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-01",
+      "note": "Tier-0: Werkstudentenstelle — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.nybris-automations.example.com/praktikum-ai-engineer",
+      "company": "Nybris Automations",
+      "title": "Praktikum AI Engineer",
+      "status": "excluded-contract:Praktikum",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-02",
+      "note": "Tier-0: Praktikum — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.palverio-analytics.example.com/ai-engineer-freelance",
+      "company": "Palverio Analytics",
+      "title": "AI Engineer (Freelance)",
+      "status": "excluded-contract:Freelance",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-03",
+      "note": "Tier-0: Freelance/Honorarbasis — keine Festanstellung."
+    },
+    {
+      "url": "https://careers.quorvex-flows.example.org/machine-learning-engineer-frankfurt-hybrid",
+      "company": "Quorvex Flows",
+      "title": "Machine Learning Engineer (Frankfurt (hybrid))",
+      "status": "excluded-location-Frankfurt",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-04",
+      "note": "Standort Frankfurt mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.rendalia-technologies.example.org/ai-consultant",
+      "company": "Rendalia Technologies",
+      "title": "AI Consultant",
+      "status": "excluded-duplicate",
+      "firstSeen": "2025-11-05",
+      "lastChanged": "2025-11-05",
+      "note": "Repost der gleichen Anzeige unter neuer Board-ID — als Dublette gefaltet."
+    },
+    {
+      "url": "https://careers.solvexo-software.example.com/ai-sales-development-representative",
+      "company": "Solvexo Software",
+      "title": "AI Sales Development Representative",
+      "status": "excluded-t1-role:not-ai",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-06",
+      "note": "Tier-1: Rolle primär Vertrieb, keine AI-IC-Rolle."
+    },
+    {
+      "url": "https://careers.tarnwick-labs.example.org/ai-product-marketing-manager",
+      "company": "Tarnwick Labs",
+      "title": "AI Product Marketing Manager",
+      "status": "excluded-role-offrole",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Tier-1: Rolle primär Marketing/Produkt, keine AI-Engineering-Rolle."
+    },
+    {
+      "url": "https://careers.umbravent-ai.example.com/ki-entwickler-stuttgart-pr-senz",
+      "company": "Umbravent AI",
+      "title": "KI-Entwickler (Stuttgart (Präsenz))",
+      "status": "excluded-location-Stuttgart",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-01",
+      "note": "Standort Stuttgart mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.vexoria-systems.example.org/ai-engineer-relocation-eu",
+      "company": "Vexoria Systems",
+      "title": "AI Engineer — relocation EU",
+      "status": "excluded-t1-employer:anonymous",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-02",
+      "note": "Tier-1: anonymer Vermittler/Relocation-Intermediär."
+    },
+    {
+      "url": "https://careers.wandrel-digital.example.org/senior-llm-engineer",
+      "company": "Wandrel Digital",
+      "title": "Senior LLM Engineer",
+      "status": "excluded-title:Senior",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-03",
+      "note": "Tier-0: Titel enthält Senior — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.xelora-dynamics.example.org/lead-ki-entwickler",
+      "company": "Xelora Dynamics",
+      "title": "Lead KI-Entwickler",
+      "status": "excluded-title:Lead",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Titel enthält Lead — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.yttova-works.example.com/ai-engineer-stuttgart-pr-senz",
+      "company": "Yttova Works",
+      "title": "AI Engineer (Stuttgart (Präsenz))",
+      "status": "excluded-location-Stuttgart",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-05",
+      "note": "Standort Stuttgart mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.zorbec-cortex.example.org/staff-llm-engineer",
+      "company": "Zorbec Cortex",
+      "title": "Staff LLM Engineer",
+      "status": "excluded-title:Staff",
+      "firstSeen": "2025-11-04",
+      "lastChanged": "2025-11-06",
+      "note": "Tier-0: Titel enthält Staff — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.avantel-automations.example.org/head-of-ai-ai-engineer",
+      "company": "Avantel Automations",
+      "title": "Head of AI (AI Engineer)",
+      "status": "excluded-title:Head",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Tier-0: 'Head of' — Führungsrolle über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.blixard-analytics.example.org/werkstudent-ai-consultant",
+      "company": "Blixard Analytics",
+      "title": "Werkstudent AI Consultant",
+      "status": "excluded-contract:Werkstudent",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-01",
+      "note": "Tier-0: Werkstudentenstelle — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.cendris-flows.example.org/ki-entwickler-frankfurt-hybrid",
+      "company": "Cendris Flows",
+      "title": "KI-Entwickler (Frankfurt (hybrid))",
+      "status": "excluded-location-Frankfurt",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-02",
+      "note": "Standort Frankfurt mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.doviqua-technologies.example.com/llm-engineer-freelance",
+      "company": "Doviqua Technologies",
+      "title": "LLM Engineer (Freelance)",
+      "status": "excluded-contract:Freelance",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-03",
+      "note": "Tier-0: Freelance/Honorarbasis — keine Festanstellung."
+    },
+    {
+      "url": "https://careers.elyvane-software.example.com/ai-automation-engineer",
+      "company": "Elyvane Software",
+      "title": "AI Automation Engineer",
+      "status": "excluded-employer",
+      "firstSeen": "2025-11-04",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Arbeitgeber steht auf der privaten Ausschlussliste (im Bundle, nicht öffentlich)."
+    },
+    {
+      "url": "https://careers.fondris-labs.example.com/ai-engineer",
+      "company": "Fondris Labs",
+      "title": "AI Engineer",
+      "status": "excluded-duplicate",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-05",
+      "note": "Repost der gleichen Anzeige unter neuer Board-ID — als Dublette gefaltet."
+    },
+    {
+      "url": "https://careers.gravonix-ai.example.org/machine-learning-engineer-frankfurt-hybrid",
+      "company": "Gravonix AI",
+      "title": "Machine Learning Engineer (Frankfurt (hybrid))",
+      "status": "excluded-location-Frankfurt",
+      "firstSeen": "2025-11-04",
+      "lastChanged": "2025-11-06",
+      "note": "Standort Frankfurt mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.helvory-systems.example.org/ai-product-marketing-manager",
+      "company": "Helvory Systems",
+      "title": "AI Product Marketing Manager",
+      "status": "excluded-role-offrole",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Tier-1: Rolle primär Marketing/Produkt, keine AI-Engineering-Rolle."
+    },
+    {
+      "url": "https://careers.indravo-digital.example.org/ki-trainer-dozent-m-w-d",
+      "company": "Indravo Digital",
+      "title": "KI-Trainer / Dozent (m/w/d)",
+      "status": "excluded-role-training",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-01",
+      "note": "Rolle ist Bildungsanbieter/Dozent, keine AI-Engineering-Rolle."
+    },
+    {
+      "url": "https://careers.jexbourne-dynamics.example.com/ai-engineer-relocation-eu",
+      "company": "Jexbourne Dynamics",
+      "title": "AI Engineer — relocation EU",
+      "status": "excluded-t1-employer:anonymous",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-02",
+      "note": "Tier-1: anonymer Vermittler/Relocation-Intermediär."
+    },
+    {
+      "url": "https://careers.kynareth-works.example.com/ai-engineer-stuttgart-pr-senz",
+      "company": "Kynareth Works",
+      "title": "AI Engineer (Stuttgart (Präsenz))",
+      "status": "excluded-location-Stuttgart",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-03",
+      "note": "Standort Stuttgart mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.lumavox-cortex.example.com/lead-ai-automation-engineer",
+      "company": "Lumavox Cortex",
+      "title": "Lead AI Automation Engineer",
+      "status": "excluded-title:Lead",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Titel enthält Lead — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.ostreon-automations.example.org/principal-llm-engineer",
+      "company": "Ostreon Automations",
+      "title": "Principal LLM Engineer",
+      "status": "excluded-title:Principal",
+      "firstSeen": "2025-11-05",
+      "lastChanged": "2025-11-05",
+      "note": "Tier-0: Titel enthält Principal — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.zephlox-analytics.example.org/staff-ai-engineer",
+      "company": "Zephlox Analytics",
+      "title": "Staff AI Engineer",
+      "status": "excluded-title:Staff",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-06",
+      "note": "Tier-0: Titel enthält Staff — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.marnovo-flows.example.org/machine-learning-engineer-berlin-4-tage-pr-senz",
+      "company": "Marnovo Flows",
+      "title": "Machine Learning Engineer (Berlin (4 Tage Präsenz))",
+      "status": "excluded-location-Berlin",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Standort Berlin mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.kelvara-technologies.example.com/werkstudent-llm-engineer",
+      "company": "Kelvara Technologies",
+      "title": "Werkstudent LLM Engineer",
+      "status": "excluded-contract:Werkstudent",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-01",
+      "note": "Tier-0: Werkstudentenstelle — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.tovelin-software.example.com/praktikum-ai-automation-engineer",
+      "company": "Tovelin Software",
+      "title": "Praktikum AI Automation Engineer",
+      "status": "excluded-contract:Praktikum",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-02",
+      "note": "Tier-0: Praktikum — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.braximo-labs.example.com/ai-engineer-freelance",
+      "company": "Braximo Labs",
+      "title": "AI Engineer (Freelance)",
+      "status": "excluded-contract:Freelance",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-03",
+      "note": "Tier-0: Freelance/Honorarbasis — keine Festanstellung."
+    },
+    {
+      "url": "https://careers.quenvor-ai.example.com/ki-entwickler-berlin-4-tage-pr-senz",
+      "company": "Quenvor AI",
+      "title": "KI-Entwickler (Berlin (4 Tage Präsenz))",
+      "status": "excluded-location-Berlin",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-04",
+      "note": "Standort Berlin mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.sarnexis-systems.example.com/ki-entwickler",
+      "company": "Sarnexis Systems",
+      "title": "KI-Entwickler",
+      "status": "excluded-duplicate",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-05",
+      "note": "Repost der gleichen Anzeige unter neuer Board-ID — als Dublette gefaltet."
+    },
+    {
+      "url": "https://careers.voltreau-digital.example.com/ai-sales-development-representative",
+      "company": "Voltreau Digital",
+      "title": "AI Sales Development Representative",
+      "status": "excluded-t1-role:not-ai",
+      "firstSeen": "2025-11-06",
+      "lastChanged": "2025-11-06",
+      "note": "Tier-1: Rolle primär Vertrieb, keine AI-IC-Rolle."
+    },
+    {
+      "url": "https://careers.ondavia-dynamics.example.com/ai-product-marketing-manager",
+      "company": "Ondavia Dynamics",
+      "title": "AI Product Marketing Manager",
+      "status": "excluded-role-offrole",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Tier-1: Rolle primär Marketing/Produkt, keine AI-Engineering-Rolle."
+    },
+    {
+      "url": "https://careers.yrixis-works.example.com/ai-engineer-stuttgart-pr-senz",
+      "company": "Yrixis Works",
+      "title": "AI Engineer (Stuttgart (Präsenz))",
+      "status": "excluded-location-Stuttgart",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-01",
+      "note": "Standort Stuttgart mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.pembero-cortex.example.com/ai-engineer-relocation-eu",
+      "company": "Pembero Cortex",
+      "title": "AI Engineer — relocation EU",
+      "status": "excluded-t1-employer:anonymous",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-02",
+      "note": "Tier-1: anonymer Vermittler/Relocation-Intermediär."
+    },
+    {
+      "url": "https://careers.crelith-automations.example.org/senior-ai-automation-engineer",
+      "company": "Crelith Automations",
+      "title": "Senior AI Automation Engineer",
+      "status": "excluded-title:Senior",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-03",
+      "note": "Tier-0: Titel enthält Senior — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.wovance-analytics.example.org/lead-ai-engineer",
+      "company": "Wovance Analytics",
+      "title": "Lead AI Engineer",
+      "status": "excluded-title:Lead",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Titel enthält Lead — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.trilune-flows.example.org/machine-learning-engineer-berlin-4-tage-pr-senz",
+      "company": "Trilune Flows",
+      "title": "Machine Learning Engineer (Berlin (4 Tage Präsenz))",
+      "status": "excluded-location-Berlin",
+      "firstSeen": "2025-11-05",
+      "lastChanged": "2025-11-05",
+      "note": "Standort Berlin mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.norvexa-technologies.example.com/staff-ki-entwickler",
+      "company": "Norvexa Technologies",
+      "title": "Staff KI-Entwickler",
+      "status": "excluded-title:Staff",
+      "firstSeen": "2025-11-04",
+      "lastChanged": "2025-11-06",
+      "note": "Tier-0: Titel enthält Staff — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.baxenfeld-software.example.com/head-of-ai-llm-engineer",
+      "company": "Baxenfeld Software",
+      "title": "Head of AI (LLM Engineer)",
+      "status": "excluded-title:Head",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Tier-0: 'Head of' — Führungsrolle über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.delarq-labs.example.org/werkstudent-llm-engineer",
+      "company": "Delarq Labs",
+      "title": "Werkstudent LLM Engineer",
+      "status": "excluded-contract:Werkstudent",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-01",
+      "note": "Tier-0: Werkstudentenstelle — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.fivora-ai.example.org/ki-entwickler-frankfurt-hybrid",
+      "company": "Fivora AI",
+      "title": "KI-Entwickler (Frankfurt (hybrid))",
+      "status": "excluded-location-Frankfurt",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-02",
+      "note": "Standort Frankfurt mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.greltis-systems.example.org/llm-engineer-freelance",
+      "company": "Greltis Systems",
+      "title": "LLM Engineer (Freelance)",
+      "status": "excluded-contract:Freelance",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-03",
+      "note": "Tier-0: Freelance/Honorarbasis — keine Festanstellung."
+    },
+    {
+      "url": "https://careers.hovanet-digital.example.org/ki-entwickler",
+      "company": "Hovanet Digital",
+      "title": "KI-Entwickler",
+      "status": "excluded-employer",
+      "firstSeen": "2025-11-04",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Arbeitgeber steht auf der privaten Ausschlussliste (im Bundle, nicht öffentlich)."
+    },
+    {
+      "url": "https://careers.iskaria-dynamics.example.com/llm-engineer",
+      "company": "Iskaria Dynamics",
+      "title": "LLM Engineer",
+      "status": "excluded-duplicate",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-05",
+      "note": "Repost der gleichen Anzeige unter neuer Board-ID — als Dublette gefaltet."
+    },
+    {
+      "url": "https://careers.jorlune-works.example.org/ki-entwickler-hamburg-on-site",
+      "company": "Jorlune Works",
+      "title": "KI-Entwickler (Hamburg (On-site))",
+      "status": "excluded-location-Hamburg",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-06",
+      "note": "Standort Hamburg mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.kravix-cortex.example.org/ai-product-marketing-manager",
+      "company": "Kravix Cortex",
+      "title": "AI Product Marketing Manager",
+      "status": "excluded-role-offrole",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Tier-1: Rolle primär Marketing/Produkt, keine AI-Engineering-Rolle."
+    },
+    {
+      "url": "https://careers.loxbury-automations.example.org/ki-trainer-dozent-m-w-d",
+      "company": "Loxbury Automations",
+      "title": "KI-Trainer / Dozent (m/w/d)",
+      "status": "excluded-role-training",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-01",
+      "note": "Rolle ist Bildungsanbieter/Dozent, keine AI-Engineering-Rolle."
+    },
+    {
+      "url": "https://careers.meranthe-analytics.example.com/ai-engineer-relocation-eu",
+      "company": "Meranthe Analytics",
+      "title": "AI Engineer — relocation EU",
+      "status": "excluded-t1-employer:anonymous",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-02",
+      "note": "Tier-1: anonymer Vermittler/Relocation-Intermediär."
+    },
+    {
+      "url": "https://careers.nybris-flows.example.com/ki-entwickler-stuttgart-pr-senz",
+      "company": "Nybris Flows",
+      "title": "KI-Entwickler (Stuttgart (Präsenz))",
+      "status": "excluded-location-Stuttgart",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-03",
+      "note": "Standort Stuttgart mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.palverio-technologies.example.org/lead-ai-engineer",
+      "company": "Palverio Technologies",
+      "title": "Lead AI Engineer",
+      "status": "excluded-title:Lead",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Titel enthält Lead — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.quorvex-software.example.com/principal-llm-engineer",
+      "company": "Quorvex Software",
+      "title": "Principal LLM Engineer",
+      "status": "excluded-title:Principal",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-05",
+      "note": "Tier-0: Titel enthält Principal — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.rendalia-labs.example.org/staff-ai-consultant",
+      "company": "Rendalia Labs",
+      "title": "Staff AI Consultant",
+      "status": "excluded-title:Staff",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-06",
+      "note": "Tier-0: Titel enthält Staff — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.solvexo-ai.example.com/ai-engineer-stuttgart-pr-senz",
+      "company": "Solvexo AI",
+      "title": "AI Engineer (Stuttgart (Präsenz))",
+      "status": "excluded-location-Stuttgart",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Standort Stuttgart mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.tarnwick-systems.example.com/werkstudent-ai-automation-engineer",
+      "company": "Tarnwick Systems",
+      "title": "Werkstudent AI Automation Engineer",
+      "status": "excluded-contract:Werkstudent",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-01",
+      "note": "Tier-0: Werkstudentenstelle — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.umbravent-digital.example.org/praktikum-ki-entwickler",
+      "company": "Umbravent Digital",
+      "title": "Praktikum KI-Entwickler",
+      "status": "excluded-contract:Praktikum",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-02",
+      "note": "Tier-0: Praktikum — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.vexoria-dynamics.example.com/ai-automation-engineer-freelance",
+      "company": "Vexoria Dynamics",
+      "title": "AI Automation Engineer (Freelance)",
+      "status": "excluded-contract:Freelance",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-03",
+      "note": "Tier-0: Freelance/Honorarbasis — keine Festanstellung."
+    },
+    {
+      "url": "https://careers.wandrel-works.example.org/machine-learning-engineer-hamburg-on-site",
+      "company": "Wandrel Works",
+      "title": "Machine Learning Engineer (Hamburg (On-site))",
+      "status": "excluded-location-Hamburg",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-04",
+      "note": "Standort Hamburg mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.xelora-cortex.example.org/ai-consultant",
+      "company": "Xelora Cortex",
+      "title": "AI Consultant",
+      "status": "excluded-duplicate",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-05",
+      "note": "Repost der gleichen Anzeige unter neuer Board-ID — als Dublette gefaltet."
+    },
+    {
+      "url": "https://careers.yttova-automations.example.com/ai-sales-development-representative",
+      "company": "Yttova Automations",
+      "title": "AI Sales Development Representative",
+      "status": "excluded-t1-role:not-ai",
+      "firstSeen": "2025-11-06",
+      "lastChanged": "2025-11-06",
+      "note": "Tier-1: Rolle primär Vertrieb, keine AI-IC-Rolle."
+    },
+    {
+      "url": "https://careers.zorbec-analytics.example.com/ai-product-marketing-manager",
+      "company": "Zorbec Analytics",
+      "title": "AI Product Marketing Manager",
+      "status": "excluded-role-offrole",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Tier-1: Rolle primär Marketing/Produkt, keine AI-Engineering-Rolle."
+    },
+    {
+      "url": "https://careers.avantel-flows.example.org/ki-entwickler-berlin-4-tage-pr-senz",
+      "company": "Avantel Flows",
+      "title": "KI-Entwickler (Berlin (4 Tage Präsenz))",
+      "status": "excluded-location-Berlin",
+      "firstSeen": "2025-11-01",
+      "lastChanged": "2025-11-01",
+      "note": "Standort Berlin mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.blixard-technologies.example.com/ai-engineer-relocation-eu",
+      "company": "Blixard Technologies",
+      "title": "AI Engineer — relocation EU",
+      "status": "excluded-t1-employer:anonymous",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-02",
+      "note": "Tier-1: anonymer Vermittler/Relocation-Intermediär."
+    },
+    {
+      "url": "https://careers.cendris-software.example.com/senior-ki-entwickler",
+      "company": "Cendris Software",
+      "title": "Senior KI-Entwickler",
+      "status": "excluded-title:Senior",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-03",
+      "note": "Tier-0: Titel enthält Senior — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.doviqua-labs.example.com/lead-ai-automation-engineer",
+      "company": "Doviqua Labs",
+      "title": "Lead AI Automation Engineer",
+      "status": "excluded-title:Lead",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Titel enthält Lead — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.elyvane-ai.example.com/ki-entwickler-stuttgart-pr-senz",
+      "company": "Elyvane AI",
+      "title": "KI-Entwickler (Stuttgart (Präsenz))",
+      "status": "excluded-location-Stuttgart",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-05",
+      "note": "Standort Stuttgart mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.fondris-systems.example.org/staff-ai-automation-engineer",
+      "company": "Fondris Systems",
+      "title": "Staff AI Automation Engineer",
+      "status": "excluded-title:Staff",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-06",
+      "note": "Tier-0: Titel enthält Staff — über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.gravonix-digital.example.com/head-of-ai-ai-engineer",
+      "company": "Gravonix Digital",
+      "title": "Head of AI (AI Engineer)",
+      "status": "excluded-title:Head",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "note": "Tier-0: 'Head of' — Führungsrolle über der Ziel-Seniorität."
+    },
+    {
+      "url": "https://careers.helvory-dynamics.example.com/werkstudent-ai-automation-engineer",
+      "company": "Helvory Dynamics",
+      "title": "Werkstudent AI Automation Engineer",
+      "status": "excluded-contract:Werkstudent",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-01",
+      "note": "Tier-0: Werkstudentenstelle — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.indravo-works.example.org/ai-engineer-berlin-4-tage-pr-senz",
+      "company": "Indravo Works",
+      "title": "AI Engineer (Berlin (4 Tage Präsenz))",
+      "status": "excluded-location-Berlin",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-02",
+      "note": "Standort Berlin mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.jexbourne-cortex.example.com/ki-entwickler-freelance",
+      "company": "Jexbourne Cortex",
+      "title": "KI-Entwickler (Freelance)",
+      "status": "excluded-contract:Freelance",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-03",
+      "note": "Tier-0: Freelance/Honorarbasis — keine Festanstellung."
+    },
+    {
+      "url": "https://careers.kynareth-automations.example.com/ki-entwickler",
+      "company": "Kynareth Automations",
+      "title": "KI-Entwickler",
+      "status": "excluded-employer",
+      "firstSeen": "2025-11-02",
+      "lastChanged": "2025-11-04",
+      "note": "Tier-0: Arbeitgeber steht auf der privaten Ausschlussliste (im Bundle, nicht öffentlich)."
+    },
+    {
+      "url": "https://careers.lumavox-analytics.example.org/ai-automation-engineer",
+      "company": "Lumavox Analytics",
+      "title": "AI Automation Engineer",
+      "status": "excluded-duplicate",
+      "firstSeen": "2025-11-04",
+      "lastChanged": "2025-11-05",
+      "note": "Repost der gleichen Anzeige unter neuer Board-ID — als Dublette gefaltet."
+    },
+    {
+      "url": "https://careers.ostreon-flows.example.org/machine-learning-engineer-stuttgart-pr-senz",
+      "company": "Ostreon Flows",
+      "title": "Machine Learning Engineer (Stuttgart (Präsenz))",
+      "status": "excluded-location-Stuttgart",
+      "firstSeen": "2025-11-04",
+      "lastChanged": "2025-11-06",
+      "note": "Standort Stuttgart mit Präsenzpflicht (>50 km), keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.zephlox-technologies.example.com/ki-ingenieur-automatisierung-m-w-d",
+      "company": "Zephlox Technologies",
+      "title": "KI-Ingenieur Automatisierung (m/w/d)",
+      "status": "excluded-deepcheck",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "fitScore": 54,
+      "dateConfirmed": true,
+      "date": "2025-10-25",
+      "location": "100 % Remote (Deutschland)",
+      "scoredBy": "opus-deepcheck",
+      "dossier": "## Stelle: KI-Ingenieur Automatisierung (m/w/d) — Zephlox Technologies (DEMO, fiktiv)\n\n**Verdikt: ABLEHNEN (Fit 54/100).** Remote-DE laut Anzeige — aber auf 18 Monate befristet.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- Vertrag laut Anzeige auf 18 Monate befristet — keine unbefristete Festanstellung.",
+      "note": "Tiefencheck: Vertrag laut Anzeige auf 18 Monate befristet — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.marnovo-software.example.com/ai-engineer-m-w-d",
+      "company": "Marnovo Software",
+      "title": "AI Engineer (m/w/d)",
+      "status": "excluded-deepcheck",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-01",
+      "fitScore": 63,
+      "dateConfirmed": true,
+      "date": "2025-10-16",
+      "location": "Remote (DE/AT)",
+      "scoredBy": "opus-deepcheck",
+      "dossier": "## Stelle: AI Engineer (m/w/d) — Marnovo Software (DEMO, fiktiv)\n\n**Verdikt: ABLEHNEN (Fit 63/100).** Remote-DE laut Anzeige — aber Präsenzpflicht 4 Tage/Woche.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- Präsenzpflicht 4 Tage/Woche, >50 km, keine Remote-Option.",
+      "note": "Tiefencheck: Präsenzpflicht 4 Tage/Woche, >50 km, keine Remote-Option."
+    },
+    {
+      "url": "https://careers.kelvara-labs.example.com/ai-solutions-engineer",
+      "company": "Kelvara Labs",
+      "title": "AI Solutions Engineer",
+      "status": "excluded-deepcheck",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-02",
+      "fitScore": 52,
+      "dateConfirmed": true,
+      "date": "2025-10-23",
+      "location": "100 % Remote (Deutschland)",
+      "scoredBy": "opus-deepcheck",
+      "dossier": "## Stelle: AI Solutions Engineer — Kelvara Labs (DEMO, fiktiv)\n\n**Verdikt: ABLEHNEN (Fit 52/100).** Remote-DE laut Anzeige — aber 1st-Level-Support-Rolle.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- Rolle ist 1st-Level-Support mit KI-Tools, kein Engineering.",
+      "note": "Tiefencheck: Rolle ist 1st-Level-Support mit KI-Tools, kein Engineering."
+    },
+    {
+      "url": "https://careers.tovelin-ai.example.com/applied-ai-engineer",
+      "company": "Tovelin AI",
+      "title": "Applied AI Engineer",
+      "status": "excluded-deepcheck",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-03",
+      "fitScore": 61,
+      "dateConfirmed": true,
+      "date": "2025-10-28",
+      "location": "Remote (DE)",
+      "scoredBy": "opus-deepcheck",
+      "dossier": "## Stelle: Applied AI Engineer — Tovelin AI (DEMO, fiktiv)\n\n**Verdikt: ABLEHNEN (Fit 61/100).** Remote-DE laut Anzeige — aber Standort außerhalb des Radius.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- Standort außerhalb des 50-km-Radius, keine Voll-Remote-Option.",
+      "note": "Tiefencheck: Standort außerhalb des 50-km-Radius, keine Voll-Remote-Option."
+    },
+    {
+      "url": "https://careers.braximo-systems.example.org/conversational-ai-engineer",
+      "company": "Braximo Systems",
+      "title": "Conversational AI Engineer",
+      "status": "excluded-deepcheck",
+      "firstSeen": "2025-11-03",
+      "lastChanged": "2025-11-04",
+      "fitScore": 54,
+      "dateConfirmed": true,
+      "date": "2025-10-20",
+      "location": "Remote (DE)",
+      "scoredBy": "opus-deepcheck",
+      "dossier": "## Stelle: Conversational AI Engineer — Braximo Systems (DEMO, fiktiv)\n\n**Verdikt: ABLEHNEN (Fit 54/100).** Remote-DE laut Anzeige — aber auf 18 Monate befristet.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- Vertrag laut Anzeige auf 18 Monate befristet — keine unbefristete Festanstellung.",
+      "note": "Tiefencheck: Vertrag laut Anzeige auf 18 Monate befristet — keine unbefristete Festanstellung."
+    },
+    {
+      "url": "https://careers.quenvor-digital.example.org/genai-engineer-remote",
+      "company": "Quenvor Digital",
+      "title": "GenAI Engineer (Remote)",
+      "status": "excluded-deepcheck",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-11-05",
+      "fitScore": 53,
+      "dateConfirmed": true,
+      "date": "2025-10-24",
+      "location": "100 % Remote (Deutschland)",
+      "scoredBy": "opus-deepcheck",
+      "dossier": "## Stelle: GenAI Engineer (Remote) — Quenvor Digital (DEMO, fiktiv)\n\n**Verdikt: ABLEHNEN (Fit 53/100).** Remote-DE laut Anzeige — aber Präsenzpflicht 4 Tage/Woche.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- Präsenzpflicht 4 Tage/Woche, >50 km, keine Remote-Option.",
+      "note": "Tiefencheck: Präsenzpflicht 4 Tage/Woche, >50 km, keine Remote-Option."
+    },
+    {
+      "url": "https://careers.sarnexis-dynamics.example.org/ai-platform-engineer",
+      "company": "Sarnexis Dynamics",
+      "title": "AI Platform Engineer",
+      "status": "excluded-deepcheck",
+      "firstSeen": "2025-11-05",
+      "lastChanged": "2025-11-06",
+      "fitScore": 61,
+      "dateConfirmed": true,
+      "date": "2025-10-29",
+      "location": "Remote (DE/AT)",
+      "scoredBy": "opus-deepcheck",
+      "dossier": "## Stelle: AI Platform Engineer — Sarnexis Dynamics (DEMO, fiktiv)\n\n**Verdikt: ABLEHNEN (Fit 61/100).** Remote-DE laut Anzeige — aber 1st-Level-Support-Rolle.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- Rolle ist 1st-Level-Support mit KI-Tools, kein Engineering.",
+      "note": "Tiefencheck: Rolle ist 1st-Level-Support mit KI-Tools, kein Engineering."
+    },
+    {
+      "url": "https://careers.voltreau-works.example.com/ai-automation-engineer",
+      "company": "Voltreau Works",
+      "title": "AI Automation Engineer",
+      "status": "excluded-deepcheck",
+      "firstSeen": "2025-10-31",
+      "lastChanged": "2025-10-31",
+      "fitScore": 66,
+      "dateConfirmed": true,
+      "date": "2025-10-15",
+      "location": "Remote (DE)",
+      "scoredBy": "opus-deepcheck",
+      "dossier": "## Stelle: AI Automation Engineer — Voltreau Works (DEMO, fiktiv)\n\n**Verdikt: ABLEHNEN (Fit 66/100).** Remote-DE laut Anzeige — aber Standort außerhalb des Radius.\n\n- Rolle deckt sich mit dem Profil (Python, LLM-Orchestrierung, Prompt Engineering) — 7/8 Must-haves\n- Kriterien: geprüft, unkritisch (Fakt).\n- Vertrag: unbefristete Festanstellung laut Anzeige\n- Standort außerhalb des 50-km-Radius, keine Voll-Remote-Option.",
+      "note": "Tiefencheck: Standort außerhalb des 50-km-Radius, keine Voll-Remote-Option."
+    }
+  ],
+  "_demo": {
+    "now": "2025-11-07T09:00:00",
+    "applog": {
+      "generated": "2025-11-07",
+      "followupDays": 14,
+      "entries": [
+        {
+          "key": "nova semantic",
+          "firma": "Nova Semantic",
+          "rolle": "Junior AI Engineer (m/w/d)",
+          "standort": "Remote (DE)",
+          "datum": "2025-11-06",
+          "status": "wartend",
+          "rueckmeldung": false,
+          "termin": null
+        },
+        {
+          "key": "elowen tech",
+          "firma": "Elowen Tech",
+          "rolle": "AI Automation Engineer (Entry)",
+          "standort": "Remote (DE)",
+          "datum": "2025-11-05",
+          "status": "wartend",
+          "rueckmeldung": false,
+          "termin": null
+        },
+        {
+          "key": "palewind systems",
+          "firma": "Palewind Systems",
+          "rolle": "Machine Learning Engineer (Data)",
+          "standort": "Remote (DE)",
+          "datum": "2025-10-20",
+          "status": "wartend",
+          "rueckmeldung": false,
+          "termin": null
+        },
+        {
+          "key": "windmere cortex",
+          "firma": "Windmere Cortex",
+          "rolle": "KI-Projektingenieur (m/w/d)",
+          "standort": "Leipzig / Remote",
+          "datum": "2025-10-05",
+          "status": "wartend",
+          "rueckmeldung": false,
+          "termin": null
+        },
+        {
+          "key": "bellstrom automata",
+          "firma": "Bellstrom Automata",
+          "rolle": "AI Engineer (Conversational)",
+          "standort": "Remote (DE)",
+          "datum": "2025-10-12",
+          "status": "gespraech",
+          "rueckmeldung": true,
+          "termin": "2025-11-12"
+        },
+        {
+          "key": "crestervine",
+          "firma": "Crestervine",
+          "rolle": "GenAI Developer (m/w/d)",
+          "standort": "Halle (Saale) / hybrid",
+          "datum": "2025-10-08",
+          "status": "absage",
+          "rueckmeldung": true,
+          "termin": null
+        },
+        {
+          "key": "opaline works",
+          "firma": "Opaline Works",
+          "rolle": "KI-Werkzeugentwickler (m/w/d)",
+          "standort": "Remote (DE)",
+          "datum": "2025-10-02",
+          "status": "zurueckgezogen",
+          "rueckmeldung": false,
+          "termin": null
+        },
+        {
+          "key": "talvane systems",
+          "firma": "Talvane Systems",
+          "rolle": "AI Engineer (m/w/d)",
+          "standort": "Remote (DE)",
+          "datum": "2025-11-05",
+          "status": "wartend",
+          "rueckmeldung": false,
+          "termin": null
+        },
+        {
+          "key": "norquist ai",
+          "firma": "Norquist AI",
+          "rolle": "AI Automation Engineer",
+          "standort": "Remote (DE)",
+          "datum": "2025-10-16",
+          "status": "wartend",
+          "rueckmeldung": false,
+          "termin": null
+        },
+        {
+          "key": "bexmoor digital",
+          "firma": "Bexmoor Digital",
+          "rolle": "GenAI Engineer (m/w/d)",
+          "standort": "Leipzig / Remote",
+          "datum": "2025-10-18",
+          "status": "gespraech",
+          "rueckmeldung": true,
+          "termin": "2025-11-14"
+        },
+        {
+          "key": "ferrolux labs",
+          "firma": "Ferrolux Labs",
+          "rolle": "LLM Engineer (m/w/d)",
+          "standort": "Remote (DE)",
+          "datum": "2025-10-11",
+          "status": "absage",
+          "rueckmeldung": true,
+          "termin": null
+        },
+        {
+          "key": "corvane works",
+          "firma": "Corvane Works",
+          "rolle": "AI Consultant (Junior)",
+          "standort": "Remote (DE)",
+          "datum": "2025-11-04",
+          "status": "wartend",
+          "rueckmeldung": false,
+          "termin": null
+        },
+        {
+          "key": "halgrove cortex",
+          "firma": "Halgrove Cortex",
+          "rolle": "KI-Entwickler (m/w/d)",
+          "standort": "Halle (Saale) / hybrid",
+          "datum": "2025-10-13",
+          "status": "wartend",
+          "rueckmeldung": false,
+          "termin": null
+        },
+        {
+          "key": "pindar analytics",
+          "firma": "Pindar Analytics",
+          "rolle": "AI Automation Specialist (m/w/d)",
+          "standort": "Remote (DE)",
+          "datum": "2025-10-06",
+          "status": "zurueckgezogen",
+          "rueckmeldung": false,
+          "termin": null
+        }
+      ]
+    },
+    "allowlist": [
+      "remotework.example.com",
+      "*.remotework.example.com",
+      "jobs-api.example.org",
+      "careers-feed.example.com"
+    ],
+    "neverlist": [
+      "talentwall.example.net",
+      "*.talentwall.example.net",
+      "jobsuche-aggregator.example.net"
+    ],
+    "door": {
+      "ok": true,
+      "jobs": {
+        "nova-semantic-jr-ai-engineer": {
+          "url": "https://careers.nova-semantic.example.org/junior-ai-engineer-m-w-d",
+          "company": "Nova Semantic",
+          "title": "Junior AI Engineer (m/w/d)",
+          "phase": "round",
+          "updated": "2025-11-07T07:05:00",
+          "round": {
+            "n": 1,
+            "companyInfo": [
+              "Nova Semantic: gründergeführtes Software-Unternehmen, Kernthema LLM-Orchestrierung.",
+              "Kleines Produktteam (laut Anzeige ~20 Personen), Entscheidungen direkt mit den Gründern.",
+              "Die Anzeige nennt als Ziel, manuelle Abläufe durch skalierbare Systeme zu ersetzen."
+            ],
+            "parts": [
+              {
+                "num": 1,
+                "name": "Schwerpunkt",
+                "recommendation": "1A",
+                "selected": "1A",
+                "why": "Die Anzeige beschreibt überwiegend Bau und Betrieb einzelner Dienste, weniger das Verketten fertiger Bausteine — also die Engineer-Fassung.",
+                "options": [
+                  {
+                    "code": "1A",
+                    "label": "Engineer",
+                    "text": "Am liebsten arbeite ich dort, wo eine Idee zu einem Dienst wird, der auch nach dem ersten Monat noch zuverlässig läuft.",
+                    "why": "Für Rollen, in denen selbst gebaut und betrieben wird."
+                  },
+                  {
+                    "code": "1B",
+                    "label": "Automation",
+                    "text": "Mich interessiert vor allem, wiederkehrende Handgriffe in überprüfbare Abläufe zu verwandeln, bei denen am Ende jemand nur noch zustimmt.",
+                    "why": "Für Rollen, deren Kern das Automatisieren bestehender Abläufe ist."
+                  }
+                ]
+              },
+              {
+                "num": 2,
+                "name": "Bezug zum Unternehmen",
+                "recommendation": "2B",
+                "selected": "2B",
+                "why": "Der Bezugssatz greift die Anzeige konkret auf und zeigt, dass die Bewerbung nicht generisch ist.",
+                "options": [
+                  {
+                    "code": "2A",
+                    "text": "Ihr Schwerpunkt auf LLM-Orchestrierung trifft genau den Bereich, in dem ich zuletzt gearbeitet habe.",
+                    "why": "Deckt den fachlichen Schwerpunkt der Anzeige ab."
+                  },
+                  {
+                    "code": "2B",
+                    "text": "Dass Nova Semantic Automatisierung als Produkt denkt und nicht als Nebenprodukt, halte ich für die schwierigere und interessantere Aufgabe.",
+                    "why": "Nennt Nova Semantic direkt und bezieht sich auf das Produktziel der Anzeige."
+                  },
+                  {
+                    "code": "2C",
+                    "text": "An der Ausschreibung spricht mich an, dass Ergebnisse messbar sein sollen und nicht nur vorführbar.",
+                    "why": "Greift den Qualitätsanspruch der Anzeige auf."
+                  },
+                  {
+                    "code": "2D",
+                    "text": "In einem Team dieser Größe ganze Abläufe zu verantworten, entspricht meiner bisherigen Arbeitsweise.",
+                    "why": "Greift die Teamgröße aus dem Steckbrief auf."
+                  },
+                  {
+                    "code": "2E",
+                    "text": "Die Verbindung aus LLM-Orchestrierung und Produktarbeit bei Nova Semantic deckt sich mit dem, worauf ich hinarbeite.",
+                    "why": "Verbindet Schwerpunkt und Produktkontext von Nova Semantic."
+                  },
+                  {
+                    "code": "2F",
+                    "text": "Dass bei Nova Semantic Werkzeuge nach Nutzen ausgewählt werden, lese ich aus der Anzeige heraus und halte es für den richtigen Maßstab.",
+                    "why": "Nimmt die Werkzeug-Freiheit aus der Anzeige auf."
+                  }
+                ]
+              }
+            ]
+          },
+          "letterText": "Jonas Berg · Musterweg 12 · 04103 Beispielstadt · Telefon: 0151 2345678 · E-Mail: jonas.berg@example.com\n\nNova Semantic GmbH · Frau Jana Roth · Parkstraße 8 · 20000 Musterstadt\n\nBeispielstadt, 7. November 2025\n\nBewerbung als Junior AI Engineer (m/w/d)\n\nSehr geehrte Frau Roth,\n\nIhre Stellenanzeige als Junior AI Engineer (m/w/d) habe ich mit Interesse gelesen. Am liebsten arbeite ich dort, wo eine Idee zu einem Dienst wird, der auch nach dem ersten Monat noch zuverlässig läuft — und genau danach klingt die beschriebene Aufgabe rund um LLM-Orchestrierung. Mein Masterstudium der Angewandten Informatik an der Technischen Hochschule Weststadt habe ich im September 2025 mit der Note 1,9 abgeschlossen, die Abschlussarbeit „Automatische Einordnung von Support-Anfragen mit vortrainierten Sprachmodellen“ wurde mit 1,7 bewertet.\n\nVon März 2023 bis August 2025 war ich bei der Kettner Datentechnik GmbH als studentische Hilfskraft in der Datenintegration beschäftigt. Dort habe ich Auswertungsdienste in Python mit FastAPI gebaut, längere Aufgaben über Celery aus dem Anfrageweg genommen, Ergebnisse in PostgreSQL abgelegt und der Fachabteilung eine schlanke Oberfläche mit Streamlit an die Hand gegeben. Für die Einordnung von Freitexten kamen vortrainierte Modelle von Hugging Face zum Einsatz.\n\nDass Nova Semantic Automatisierung als Produkt denkt und nicht als Nebenprodukt, halte ich für die schwierigere und interessantere Aufgabe. Wie ich arbeite, lässt sich an einem privaten Projekt ablesen: einem kleinen Dienst, der eingehende PDF-Rechnungen ausliest, die Positionen gegen die Bestellung hält und nur bei Abweichungen meldet (github.com/jonasberg-dev/belegpruefer). Anfangen kann ich ab sofort; über ein Gespräch würde ich mich freuen.\n\nMit freundlichen Grüßen\n\nJonas Berg",
+          "assumptions": [
+            "Ziel: unbefristete Junior-Rolle, Voll-Remote DE.",
+            "Empfängeradresse über das offizielle Impressum geprüft.",
+            "Projektlink wird im Schlussabsatz genannt.",
+            "Kein Gehaltswunsch genannt (nur auf ausdrückliche Nachfrage)."
+          ]
+        },
+        "cortexa-ai-automation-engineer": {
+          "url": "https://careers.cortexa-systems.example.org/ai-automation-engineer",
+          "company": "Cortexa Systems",
+          "title": "AI Automation Engineer",
+          "phase": "round",
+          "updated": "2025-11-06T16:20:00",
+          "round": {
+            "n": 1,
+            "companyInfo": [
+              "Cortexa Systems: gründergeführtes Software-Unternehmen, Kernthema Workflow-Automatisierung.",
+              "Kleines Produktteam (laut Anzeige ~20 Personen), Entscheidungen direkt mit den Gründern.",
+              "Die Anzeige nennt als Ziel, manuelle Abläufe durch skalierbare Systeme zu ersetzen."
+            ],
+            "parts": [
+              {
+                "num": 1,
+                "name": "Schwerpunkt",
+                "recommendation": "1A",
+                "selected": "1A",
+                "why": "Die Anzeige beschreibt überwiegend Bau und Betrieb einzelner Dienste, weniger das Verketten fertiger Bausteine — also die Engineer-Fassung.",
+                "options": [
+                  {
+                    "code": "1A",
+                    "label": "Engineer",
+                    "text": "Am liebsten arbeite ich dort, wo eine Idee zu einem Dienst wird, der auch nach dem ersten Monat noch zuverlässig läuft.",
+                    "why": "Für Rollen, in denen selbst gebaut und betrieben wird."
+                  },
+                  {
+                    "code": "1B",
+                    "label": "Automation",
+                    "text": "Mich interessiert vor allem, wiederkehrende Handgriffe in überprüfbare Abläufe zu verwandeln, bei denen am Ende jemand nur noch zustimmt.",
+                    "why": "Für Rollen, deren Kern das Automatisieren bestehender Abläufe ist."
+                  }
+                ]
+              },
+              {
+                "num": 2,
+                "name": "Bezug zum Unternehmen",
+                "recommendation": "2B",
+                "selected": "2B",
+                "why": "Der Bezugssatz greift die Anzeige konkret auf und zeigt, dass die Bewerbung nicht generisch ist.",
+                "options": [
+                  {
+                    "code": "2A",
+                    "text": "Ihr Schwerpunkt auf Workflow-Automatisierung trifft genau den Bereich, in dem ich zuletzt gearbeitet habe.",
+                    "why": "Deckt den fachlichen Schwerpunkt der Anzeige ab."
+                  },
+                  {
+                    "code": "2B",
+                    "text": "Dass Cortexa Systems Automatisierung als Produkt denkt und nicht als Nebenprodukt, halte ich für die schwierigere und interessantere Aufgabe.",
+                    "why": "Nennt Cortexa Systems direkt und bezieht sich auf das Produktziel der Anzeige."
+                  },
+                  {
+                    "code": "2C",
+                    "text": "An der Ausschreibung spricht mich an, dass Ergebnisse messbar sein sollen und nicht nur vorführbar.",
+                    "why": "Greift den Qualitätsanspruch der Anzeige auf."
+                  },
+                  {
+                    "code": "2D",
+                    "text": "In einem Team dieser Größe ganze Abläufe zu verantworten, entspricht meiner bisherigen Arbeitsweise.",
+                    "why": "Greift die Teamgröße aus dem Steckbrief auf."
+                  },
+                  {
+                    "code": "2E",
+                    "text": "Die Verbindung aus Workflow-Automatisierung und Produktarbeit bei Cortexa Systems deckt sich mit dem, worauf ich hinarbeite.",
+                    "why": "Verbindet Schwerpunkt und Produktkontext von Cortexa Systems."
+                  },
+                  {
+                    "code": "2F",
+                    "text": "Dass bei Cortexa Systems Werkzeuge nach Nutzen ausgewählt werden, lese ich aus der Anzeige heraus und halte es für den richtigen Maßstab.",
+                    "why": "Nimmt die Werkzeug-Freiheit aus der Anzeige auf."
+                  }
+                ]
+              }
+            ]
+          },
+          "letterText": "Jonas Berg · Musterweg 12 · 04103 Beispielstadt · Telefon: 0151 2345678 · E-Mail: jonas.berg@example.com\n\nCortexa Systems GmbH · Herrn Tobias Wenzel · Hafenring 3 · 30000 Beispielstadt\n\nBeispielstadt, 6. November 2025\n\nBewerbung als AI Automation Engineer\n\nSehr geehrter Herr Wenzel,\n\nIhre Stellenanzeige als AI Automation Engineer habe ich mit Interesse gelesen. Am liebsten arbeite ich dort, wo eine Idee zu einem Dienst wird, der auch nach dem ersten Monat noch zuverlässig läuft — und genau danach klingt die beschriebene Aufgabe rund um Workflow-Automatisierung. Mein Masterstudium der Angewandten Informatik an der Technischen Hochschule Weststadt habe ich im September 2025 mit der Note 1,9 abgeschlossen, die Abschlussarbeit „Automatische Einordnung von Support-Anfragen mit vortrainierten Sprachmodellen“ wurde mit 1,7 bewertet.\n\nVon März 2023 bis August 2025 war ich bei der Kettner Datentechnik GmbH als studentische Hilfskraft in der Datenintegration beschäftigt. Dort habe ich Auswertungsdienste in Python mit FastAPI gebaut, längere Aufgaben über Celery aus dem Anfrageweg genommen, Ergebnisse in PostgreSQL abgelegt und der Fachabteilung eine schlanke Oberfläche mit Streamlit an die Hand gegeben. Für die Einordnung von Freitexten kamen vortrainierte Modelle von Hugging Face zum Einsatz.\n\nDass Cortexa Systems Automatisierung als Produkt denkt und nicht als Nebenprodukt, halte ich für die schwierigere und interessantere Aufgabe. Wie ich arbeite, lässt sich an einem privaten Projekt ablesen: einem kleinen Dienst, der eingehende PDF-Rechnungen ausliest, die Positionen gegen die Bestellung hält und nur bei Abweichungen meldet (github.com/jonasberg-dev/belegpruefer). Anfangen kann ich ab sofort; über ein Gespräch würde ich mich freuen.\n\nMit freundlichen Grüßen\n\nJonas Berg",
+          "assumptions": [
+            "Ziel: unbefristete Junior-Rolle, Voll-Remote DE.",
+            "Empfängeradresse über das offizielle Impressum geprüft.",
+            "Projektlink wird im Schlussabsatz genannt."
+          ]
+        },
+        "verolix-ai-consultant-junior": {
+          "url": "https://careers.verolix-labs.example.org/ai-consultant-junior",
+          "company": "Verolix Labs",
+          "title": "AI Consultant (Junior)",
+          "phase": "final",
+          "updated": "2025-11-06T09:00:00",
+          "letterText": "Jonas Berg · Musterweg 12 · 04103 Beispielstadt · Telefon: 0151 2345678 · E-Mail: jonas.berg@example.com\n\nVerolix Labs GmbH · Frau Dr. Annika Falk · Innovationsweg 4 · 40000 Musterstadt\n\nBeispielstadt, 6. November 2025\n\nBewerbung als AI Consultant (Junior)\n\nSehr geehrte Frau Dr. Falk,\n\nIhre Stellenanzeige als AI Consultant (Junior) habe ich mit Interesse gelesen. Am liebsten arbeite ich dort, wo eine Idee zu einem Dienst wird, der auch nach dem ersten Monat noch zuverlässig läuft — und genau danach klingt die beschriebene Aufgabe rund um KI-Beratung. Mein Masterstudium der Angewandten Informatik an der Technischen Hochschule Weststadt habe ich im September 2025 mit der Note 1,9 abgeschlossen, die Abschlussarbeit „Automatische Einordnung von Support-Anfragen mit vortrainierten Sprachmodellen“ wurde mit 1,7 bewertet.\n\nVon März 2023 bis August 2025 war ich bei der Kettner Datentechnik GmbH als studentische Hilfskraft in der Datenintegration beschäftigt. Dort habe ich Auswertungsdienste in Python mit FastAPI gebaut, längere Aufgaben über Celery aus dem Anfrageweg genommen, Ergebnisse in PostgreSQL abgelegt und der Fachabteilung eine schlanke Oberfläche mit Streamlit an die Hand gegeben. Für die Einordnung von Freitexten kamen vortrainierte Modelle von Hugging Face zum Einsatz.\n\nDass Verolix Labs Automatisierung als Produkt denkt und nicht als Nebenprodukt, halte ich für die schwierigere und interessantere Aufgabe. Wie ich arbeite, lässt sich an einem privaten Projekt ablesen: einem kleinen Dienst, der eingehende PDF-Rechnungen ausliest, die Positionen gegen die Bestellung hält und nur bei Abweichungen meldet (github.com/jonasberg-dev/belegpruefer). Anfangen kann ich ab sofort; über ein Gespräch würde ich mich freuen.\n\nMit freundlichen Grüßen\n\nJonas Berg",
+          "assumptions": [
+            "Ziel: unbefristete Junior-Rolle, Voll-Remote DE.",
+            "Empfängeradresse über das offizielle Impressum geprüft.",
+            "Projektlink wird im Schlussabsatz genannt.",
+            "Kein Gehaltswunsch genannt (nur auf ausdrückliche Nachfrage)."
+          ]
+        },
+        "quantid-junior-llm-engineer": {
+          "url": "https://careers.quantid-robotics.example.org/junior-llm-engineer",
+          "company": "Quantid Robotics",
+          "title": "Junior LLM Engineer",
+          "phase": "requested",
+          "updated": "2025-11-07T08:57:00"
+        },
+        "aurelio-applied-ai-engineer": {
+          "url": "https://careers.aurelio-vision.example.org/applied-ai-engineer",
+          "company": "Aurelio Vision",
+          "title": "Applied AI Engineer",
+          "phase": "pdf-requested",
+          "updated": "2025-11-07T08:30:00"
+        },
+        "brightloom-ki-berater": {
+          "url": "https://careers.brightloom.example.org/ki-berater-m-w-d",
+          "company": "Brightloom",
+          "title": "KI Berater (m/w/d)",
+          "phase": "sent",
+          "updated": "2025-11-05T11:00:00",
+          "letterText": "Jonas Berg · Musterweg 12 · 04103 Beispielstadt · Telefon: 0151 2345678 · E-Mail: jonas.berg@example.com\n\nBrightloom GmbH · Herrn Michael Kern · Lindenallee 21 · 50000 Beispielstadt\n\nBeispielstadt, 5. November 2025\n\nBewerbung als KI Berater (m/w/d)\n\nSehr geehrter Herr Kern,\n\nIhre Stellenanzeige als KI Berater (m/w/d) habe ich mit Interesse gelesen. Am liebsten arbeite ich dort, wo eine Idee zu einem Dienst wird, der auch nach dem ersten Monat noch zuverlässig läuft — und genau danach klingt die beschriebene Aufgabe rund um KI-gestützte Prozesse. Mein Masterstudium der Angewandten Informatik an der Technischen Hochschule Weststadt habe ich im September 2025 mit der Note 1,9 abgeschlossen, die Abschlussarbeit „Automatische Einordnung von Support-Anfragen mit vortrainierten Sprachmodellen“ wurde mit 1,7 bewertet.\n\nVon März 2023 bis August 2025 war ich bei der Kettner Datentechnik GmbH als studentische Hilfskraft in der Datenintegration beschäftigt. Dort habe ich Auswertungsdienste in Python mit FastAPI gebaut, längere Aufgaben über Celery aus dem Anfrageweg genommen, Ergebnisse in PostgreSQL abgelegt und der Fachabteilung eine schlanke Oberfläche mit Streamlit an die Hand gegeben. Für die Einordnung von Freitexten kamen vortrainierte Modelle von Hugging Face zum Einsatz.\n\nDass Brightloom Automatisierung als Produkt denkt und nicht als Nebenprodukt, halte ich für die schwierigere und interessantere Aufgabe. Wie ich arbeite, lässt sich an einem privaten Projekt ablesen: einem kleinen Dienst, der eingehende PDF-Rechnungen ausliest, die Positionen gegen die Bestellung hält und nur bei Abweichungen meldet (github.com/jonasberg-dev/belegpruefer). Anfangen kann ich ab sofort; über ein Gespräch würde ich mich freuen.\n\nMit freundlichen Grüßen\n\nJonas Berg"
+        }
+      },
+      "queue": [
+        {
+          "id": "nova-semantic-jr-ai-engineer",
+          "url": "https://careers.nova-semantic.example.org/junior-ai-engineer-m-w-d",
+          "company": "Nova Semantic",
+          "title": "Junior AI Engineer (m/w/d)",
+          "fitScore": 82
+        },
+        {
+          "id": "cortexa-ai-automation-engineer",
+          "url": "https://careers.cortexa-systems.example.org/ai-automation-engineer",
+          "company": "Cortexa Systems",
+          "title": "AI Automation Engineer",
+          "fitScore": 66
+        },
+        {
+          "id": "verolix-ai-consultant-junior",
+          "url": "https://careers.verolix-labs.example.org/ai-consultant-junior",
+          "company": "Verolix Labs",
+          "title": "AI Consultant (Junior)",
+          "fitScore": 74
+        },
+        {
+          "id": "quantid-junior-llm-engineer",
+          "url": "https://careers.quantid-robotics.example.org/junior-llm-engineer",
+          "company": "Quantid Robotics",
+          "title": "Junior LLM Engineer",
+          "fitScore": 66
+        },
+        {
+          "id": "brightloom-ki-berater",
+          "url": "https://careers.brightloom.example.org/ki-berater-m-w-d",
+          "company": "Brightloom",
+          "title": "KI Berater (m/w/d)",
+          "fitScore": 57
+        }
+      ]
+    },
+    "marks": {
+      "https://careers.halcyon-data.example.com/ki-entwickler-w-m-d": {
+        "mark": "bewerben",
+        "date": "2025-11-06"
+      },
+      "https://careers.zephlox-labs.example.com/machine-learning-engineer-llm": {
+        "mark": "bewerben",
+        "date": "2025-11-06"
+      },
+      "https://careers.marnovo-ai.example.com/ai-engineer-m-w-d": {
+        "mark": "merken",
+        "date": "2025-11-06"
+      }
+    }
+  }
+}

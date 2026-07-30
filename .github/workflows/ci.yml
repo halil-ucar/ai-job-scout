@@ -1,0 +1,27 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  selftest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Demo-data generator selftest (determinism + coverage + overlap-zero)
+        run: python3 make_demo_data.py --selftest
+      - name: The committed demo data is exactly what the generator writes
+        run: |
+          python3 make_demo_data.py
+          git diff --exit-code -- demo-seen.json
+      - name: The demo artifact carries exactly the committed demo data
+        run: python3 scripts/check_demo_payload.py
+      - name: Byte-compile every Python entry point and excerpt
+        run: python3 -m py_compile build_demo.py make_demo_data.py onepager_build.py excerpts/*.py
+      - name: Shell syntax check (liveness engine excerpt)
+        run: bash -n excerpts/livecheck.sh

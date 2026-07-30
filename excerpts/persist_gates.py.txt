@@ -1,0 +1,58 @@
+# Excerpt from the private production repo (as of 2026-07) — for illustration only.
+#
+# The "refuse-to-persist" core of persist_run.py. Persistence is deterministic and
+# SELF-ENFORCING: a hand-assembled or incompletely verified result cannot be written
+# to the database in the first place. The same conditions are encoded in THREE
+# synchronized places (the workflow's `isMatch()`, this writer, and the post-run gate
+# assert_run_deepchecked.py) and additionally run server-side as a CI gate before any
+# merge to `main`. A run that skipped the deep check can therefore not slip through
+# as a "match" anywhere.
+
+ENGINE_MARKER = "ai-job-search-v2-deepcheck"
+DOSSIER_MIN_LEN = 150
+FIT_FLOOR = 50  # fitScore (0-100) is THE fit scale; below 50 -> never a confirmed match
+
+
+def _is_match(status):
+    return str(status or "").strip().lower().startswith("included")
+
+
+def _valid_match_entry(e):
+    """A confirmed match MUST carry the deep-check artifacts — otherwise it is rejected."""
+    d = e.get("dossier")
+    f = e.get("fitScore")
+    # 1) real dossier: >= 150 characters and headed with "Stelle:" (the dossiers are German)
+    if not (isinstance(d, str) and len(d.strip()) >= DOSSIER_MIN_LEN and "stelle" in d.lower()):
+        return False
+    # 2) fitScore is the only fit scale; a match must clear the user's fit threshold
+    if not (isinstance(f, (int, float)) and not isinstance(f, bool) and FIT_FLOOR <= f <= 100):
+        return False
+    # 3) CRITERIA hard gate: the exclusion criterion (the privately kept exclusion
+    #    criteria) must have been POSITIVELY researched and ruled out with evidence
+    if e.get("criteriaConfirmed") is not True:
+        return False
+    ev = e.get("criteriaEvidence")
+    if not (isinstance(ev, str) and len(ev.strip()) > 0):
+        return False
+    return True
+
+
+def persist(db, result, run, label="", note=""):
+    """Return (ok, db_or_problems). Mutates a copy; on failure writes NOTHING."""
+    problems = []
+    # 0) only a genuine deep-check workflow result carries the engine marker
+    engine = (result or {}).get("engine", "")
+    if str(engine).strip().lower() != ENGINE_MARKER:
+        problems.append("result.engine is %r, expected %r -> not a deep-check workflow result; "
+                        "refusing to persist." % (engine, ENGINE_MARKER))
+    additions = (result or {}).get("memoryAdditions") or []
+    # 1) validate EVERY confirmed match against the deep-check artifacts BEFORE writing
+    for e in additions:
+        if _is_match(e.get("status")) and not _valid_match_entry(e):
+            problems.append("confirmed match without a valid dossier+fitScore(50..100): %s | %s "
+                            "(status=%s) -> refusing to persist."
+                            % (e.get("company", "?"), e.get("title", "?"), e.get("status", "?")))
+    if problems:
+        return (False, problems)  # <- hard refusal: the database is not touched
+
+    # ... only from here on the actual merge (per-run tracking, repost URL refresh, run record) ...
