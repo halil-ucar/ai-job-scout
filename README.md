@@ -1,9 +1,9 @@
 # AI Job Scout
 
+[![ci](https://github.com/halil-ucar/ai-job-scout/actions/workflows/ci.yml/badge.svg)](https://github.com/halil-ucar/ai-job-scout/actions/workflows/ci.yml)
+
 **▶ [Open the demo](https://halil-ucar.github.io/ai-job-scout/)** — no login, no setup.
 Click through matches, review queue and archive — all data fictional.
-
-[![ci](https://github.com/halil-ucar/ai-job-scout/actions/workflows/ci.yml/badge.svg)](https://github.com/halil-ucar/ai-job-scout/actions/workflows/ci.yml)
 
 **An autonomous job-discovery pipeline with staged LLM verification — built from
 Claude Code workflows (multi-agent orchestration) and deterministic Python.**
