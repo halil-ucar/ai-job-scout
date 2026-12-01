@@ -6,7 +6,7 @@ An autonomous job-discovery pipeline with staged LLM verification — built from
 The relevant job boards are walled against bots, web search only yields samples, and naive LLM screening is expensive and produces false positives: dead links, wrong roles, re-uploaded duplicates. What is needed is not "an LLM classifies jobs" but the reliability architecture around it.
 
 ## Architecture
-- Discovery from complementary signals (role-in-title + role-in-body + tool signals), repeated to saturation, plus four free job APIs, employer watchlist feeds and a Gmail alert bridge.
+- Discovery from complementary signals (role-in-title + role-in-body + tool signals), searched in two passes per run, plus two free job APIs, official employer career feeds and a Gmail alert bridge.
 - Canonical repost dedup folds cross-board re-uploads (company+title, URL history).
 - Hard liveness gate (curl engine) first — it saves tokens, and a search snippet never counts as evidence.
 - Three escalating verification tiers: tier-0 regex (0 tokens) → tier-1 cheap LLM triage → tier-2 deep check (employer research + criteria-injected verify, fitScore 0–100).
@@ -20,7 +20,7 @@ The relevant job boards are walled against bots, web search only yields samples,
 - Proven criteria delivery + counter-check: every criteria-carrying prompt ends with a receipt token (no valid echo → no verdict), and every match candidate gets one adversarial second opinion from the expensive model.
 
 ## Numbers
-~1,180 tracked postings across 56 runs, 21 scripts with an offline selftest, discovery from WebSearch lanes + 4 free APIs + employer watchlist + Gmail bridge (as of 2026-07).
+~1,700 tracked postings across 110 runs, 31 scripts with an offline selftest, discovery from WebSearch lanes + 2 free APIs + employer watchlist + Gmail bridge (as of 2026-12).
 
 ## Stack
 Python 3 (stdlib-first) · Claude Code workflow (multi-agent JS) · Bash/curl · GitHub Actions · Google Drive API + Apps Script · GitHub Pages + Apps Script (the "door", a one-click path from the phone) · fpdf2.

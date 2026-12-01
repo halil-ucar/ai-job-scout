@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Excerpt from the private production repo (as of 2026-07) — for illustration only.
+# Excerpt from the private production repo (as of 2026-07; the Senior rule updated 2026-12) — for illustration only.
 """
 prefilter.py — Tier-0 DETERMINISTIC criteria pre-filter (0 tokens, 0 latency).
 
@@ -9,8 +9,12 @@ postings that fail an OBJECTIVE, high-confidence rule, so the LLM only sees the 
 DESIGN — chosen to NEVER throw out a job that might actually fit (no false negatives):
   - We reject ONLY on confident, word-boundaried signals in the short structured fields
     (job TITLE, employer name):
-      * seniority words   (Senior / Lead / Principal / Architect(/-ekt) / Expert(e) /
+      * seniority words   (Lead / Principal / Architect(/-ekt) / Expert(e) /
                            Director / Head of / VP / Professional / Staff)
+                           A bare "Senior" is NOT rejected here: Senior-titled postings go to the
+                           years gate (an extraction agent returns the minimum years the ad requires
+                           plus the verbatim quote; code archives only > 3 years backed by the quote;
+                           no number, an unreadable ad or an agent failure never rejects).
       * excluded employers — the blacklist is PRIVATE and loaded at runtime from the env
                            bundle (job-scout/criteria_loader.py); NOT hardcoded/committed here.
       * unambiguous non-permanent contract words in the title (Werkstudent / Praktikum /
@@ -42,8 +46,8 @@ import sys, json, re, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import criteria_loader  # employer blacklist comes from the PRIVATE env bundle, never committed here
 
+# No "Senior" entry on purpose: a Senior title is decided by the years gate, not by Tier 0.
 SENIORITY = [
-    (re.compile(r"\bsenior\b", re.I), "title:Senior"),
     (re.compile(r"\blead\b", re.I), "title:Lead"),
     (re.compile(r"\bprincipal\b", re.I), "title:Principal"),
     (re.compile(r"\barchite[kc]t\b", re.I), "title:Architect"),          # not Architektur/architecture
