@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Excerpt from the private production repo (as of 2026-07) — for illustration only.
+# Excerpt from the private production repo (as of 2026-07; a host-specific branch that production
+# no longer has was removed from this excerpt in 2026-12) — for illustration only.
 # livecheck.sh — "A" engine: hard liveness check for job postings.
 # Deterministic, ~0 model tokens. Run on the shortlist URL list.
 #
@@ -44,33 +45,11 @@ proxyargs=()
 [ -f "$CA" ] && proxyargs+=(--cacert "$CA")
 
 check() {
-  local url="$1" host code ec body vt status refnr enc bacode
+  local url="$1" host code ec body vt status
   # 0) NOFETCH hosts: never request directly (ToS / bot-wall) -> AMBIG, resolve via WebSearch
   host=$(printf '%s' "$url" | sed -E 's#^[a-zA-Z]+://([^/]+).*#\1#')
   if printf '%s' "$host" | grep -qiE "$NOFETCH"; then
     printf "AMBIG\t-\t-\t%s\n" "$url"; return
-  fi
-  # 0b) Arbeitsagentur jobdetail pages are a JS app (an HTTP probe is meaningless), but the SAME
-  #     public API that fetch_apis.py uses verifies the posting HARD by its refnr:
-  #     pc/v4/jobdetails/<base64(refnr)> -> 200 = LIVE, 404 (STELLENANGEBOT_NICHT_GEFUNDEN) = DEAD.
-  #     (Endpoint verified live 2026-07-06 with live + dead + bogus refnrs.) This makes BA postings
-  #     match-eligible: engine-A LIVE via direct. refnr may contain '/' (e.g. 13319-879976/1_..-S),
-  #     so capture up to ?/# and percent-encode the base64 (+ / =) for the URL path.
-  if printf '%s' "$url" | grep -qiE '^https?://(www\.)?arbeitsagentur\.de/jobsuche/jobdetail/'; then
-    refnr=$(printf '%s' "$url" | sed -E 's#^[a-zA-Z]+://[^/]+/jobsuche/jobdetail/([^?\#]+).*#\1#')
-    if [ -n "$refnr" ] && [ "$refnr" != "$url" ]; then
-      enc=$(printf '%s' "$refnr" | base64 | tr -d '\n' | sed 's/+/%2B/g; s#/#%2F#g; s/=/%3D/g')
-      bacode=$(curl -sS -A "$UA" "${proxyargs[@]}" -m 20 -H "X-API-Key: jobboerse-jobsuche" \
-        -o /dev/null -w "%{http_code}" \
-        "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobdetails/$enc" 2>/dev/null)
-      [ "${DELAY:-0}" != "0" ] && sleep "$DELAY"
-      case "$bacode" in
-        200) printf "LIVE\t%s\t-\t%s\n" "$bacode" "$url"; return;;
-        404) printf "DEAD\t%s\t-\t%s\n" "$bacode" "$url"; return;;
-        000) printf "BLOCKED\t000\t-\t%s\n" "$url"; return;;
-        *) : ;;  # 403/5xx/... -> fall through to the normal HTTP probe below (asymmetric-safe)
-      esac
-    fi
   fi
   # 1) cheap status probe (range-GET = works where HEAD 405s)
   code=$(curl -sS -L -r 0-0 -A "$UA" "${proxyargs[@]}" -m 25 -o /dev/null \

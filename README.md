@@ -43,16 +43,16 @@ Running an LLM over every raw posting is therefore both **unreliable** and
 flowchart TD
     subgraph SRC["Discovery — multiple complementary sources"]
       WS["WebSearch lanes<br/>role-in-title + role-in-body + tool signals (n8n/LLM/RAG)"]
-      API["4 free job APIs<br/>arbeitnow · Bundesagentur für Arbeit · remotive · himalayas"]
-      WATCH["Employer watchlist<br/>official Personio/Ashby/softgarden/RSS feeds"]
+      API["2 free job APIs<br/>arbeitnow · himalayas"]
+      WATCH["Employer watchlist — official career feeds<br/>Personio · Ashby · softgarden · Teamtailor/RSS · Greenhouse · Recruitee<br/>grows itself from in-scope finds on audited hosts"]
       MAIL["Gmail alert bridge<br/>Indeed / StepStone / LinkedIn"]
     end
     SRC --> DEDUP["Canonical repost dedup<br/>company+title, fuzzy · URL history"]
     DEDUP --> LIVE{"HARD liveness gate<br/>curl engine · 200 / 404 / 410"}
     LIVE -->|"DEAD / SOFT-DEAD"| DROP["dropped"]
-    LIVE -->|"LIVE / AMBIG"| T0["Tier 0 regex prefilter — 0 tokens<br/>seniority · contract type · out-of-field roles"]
+    LIVE -->|"LIVE / AMBIG"| T0["Tier 0 regex prefilter — 0 tokens<br/>confident seniority words · contract type · out-of-field roles<br/>(a bare 'Senior' goes to the years gate)"]
     T0 --> T1["Tier 1 cheap LLM triage<br/>reads only the posting, drops certain non-fits"]
-    T1 --> T2["Tier 2 deep check — expensive model<br/>employer research + criteria-injected verify<br/>fitScore 0–100"]
+    T1 --> T2["Tier 2 deep check — expensive model<br/>employer research + criteria-injected verify<br/>six-part rubric, summed in code → fitScore 0–100"]
     T2 --> PERSIST["Deterministic persistence<br/>3 synchronous code gates + server-side CI merge gate"]
     PERSIST --> DASH["Dashboard artifact + Google Drive mirror"]
     DASH --> ACT["User action channel<br/>applied / reviewed / discarded — idempotent"]
@@ -61,8 +61,8 @@ flowchart TD
 
 Discovery draws candidates from **complementary signals**: role-in-title and
 role-in-body plus tool signals — because many real AI-automation roles never carry
-"AI" in the title. The search is repeated to **saturation** (union, deduplicated) and
-extended by deterministic free feeds. The pipeline then runs **once** over the
+"AI" in the title. The search runs in **two passes** per run (union, deduplicated) and
+is extended by deterministic free feeds. The pipeline then runs **once** over the
 deduplicated union: hard liveness first (it saves tokens), then the three
 verification tiers. Confirmed matches are produced exclusively by the tier-2 deep
 check.
@@ -93,8 +93,11 @@ The central decisions, each as *problem → decision → effect*.
   cost more than false positives here, since a false positive only costs one later
   check. *Decision:* tiers 0/1 reject **only** on word-boundary-safe hits; every
   doubt is passed upward. *Effect:* "Expert" rejects, "Expertise" does not; "intern"
-  is not "international". Location and all semantic criteria stay entirely with the
-  LLM.
+  is not "international". A bare "Senior" is not rejected by regex at all: a small
+  extraction agent returns the minimum years the ad requires plus the verbatim quote,
+  and code archives the posting only on more than three years backed by that quote —
+  no number, an unreadable ad or an agent failure never rejects. Location and all
+  semantic criteria stay entirely with the LLM.
 
 - **Fail-closed vs. fail-open — chosen deliberately per path.**
   *Problem:* "always abort safely" is wrong when a network hiccup would kill a run;
@@ -113,8 +116,8 @@ The central decisions, each as *problem → decision → effect*.
 - **Every data mutation goes through tested scripts — the LLM never merges by hand.**
   *Problem:* hand-merged results lose markers or invent "matches". *Decision:*
   persistence, sweeps and action ingest are deterministic scripts with **offline
-  selftests** (21 scripts carry `--selftest`). *Effect:* the gates can be verified
-  without a model and without a network.
+  selftests** (31 scripts carry `--selftest`, auto-discovered by one runner script).
+  *Effect:* the gates can be verified without a model and without a network.
 
 - **Delivery receipt for prompt content (canary).**
   *Problem:* a relay fault can silently mangle the most important prompt ingredient —
@@ -139,6 +142,30 @@ The central decisions, each as *problem → decision → effect*.
   (base64 JSON); a loader pulls them at runtime. *Effect:* the committed repo
   contains the mechanism, never the data — and so does this public showcase.
 
+- **The fit score is summed in code, not estimated by the model.**
+  *Problem:* a holistic 0–100 number from the model hides its weighting, and scores
+  from different runs are hard to compare. *Decision:* the model fills six sub-scores,
+  each with an evidence line; code sums them. *Effect:* the weighting is fixed in code
+  and scores are comparable across runs.
+
+- **Judgement stages are frozen by a test.**
+  *Problem:* an innocent-looking edit can change what a judging agent receives, and
+  nothing fails. *Decision:* the real workflow script runs offline through a fixture
+  scenario with scripted agent answers (0 tokens); every judgement call — prompt hash
+  plus model, effort, schema and all call options — is compared with a golden file.
+  The same harness runs 224 plumbing checks. *Effect:* an unintended change to a
+  judging stage turns the test red before it reaches a run.
+
+- **Every fetched host is audited first.**
+  *Problem:* beyond the walled boards named above, any host may forbid automated
+  access in its terms. *Decision:* before first use, each host's robots.txt,
+  text-and-data-mining reservation and original visitor terms are read and the verdict
+  is recorded with the quote; forbidding hosts go on a never-fetch list enforced in
+  code in three synchronized, parity-tested places (workflow, liveness engine,
+  allowlist checker), behind a deny-by-default network allowlist (about 100 hosts).
+  *Effect:* neither scripts nor agents fetch such a host; a find there is only a hint
+  that must be re-located on the employer's own page.
+
 - **Measured feedback loops.**
   *Problem:* caps (how many discovery passes?) are otherwise guesswork. *Decision:*
   per run, token spend and the marginal discovery yield per pass are persisted.
@@ -152,9 +179,11 @@ The central decisions, each as *problem → decision → effect*.
 Real incidents from operation — and the architecture changes they triggered.
 
 - **The 411-agent run.** An under-filled dedup list sent ~150 long-known postings
-  through the expensive deep check again. → The workflow now loads the on-disk
-  history itself and **unions** it with its input — a too-short list can no longer
-  drive up cost.
+  through the expensive deep check again. Later, a relay model returned a schema-valid
+  but **empty** chunk of the dedup view; the workflow counted it as loaded and
+  re-checked decided postings. → No model copies the dedup view (about 1,700 entries)
+  or the private criteria any more: a preparation script builds the view in code and a
+  generated wrapper hands it to the workflow as **data**.
 - **Snippet "liveness" shipped dead links.** An aggregator "match" (LinkedIn class)
   had long closed by the time it was reported. → Liveness became a **hard code
   gate**: only the curl engine (directly or via a specific canonical URL) counts; a
@@ -170,21 +199,32 @@ Real incidents from operation — and the architecture changes they triggered.
   private criteria. → The criteria now travel as **data** (deterministically
   length-validated) instead of through model hands, every prompt carries the delivery
   receipt (canary), and a criteria-less run shuts the LLM tiers down entirely.
+- **A usage limit mid-run produced a normal-looking result.** Every further agent
+  failed instantly; the script kept launching hundreds and returned a result full of
+  failure placeholders. → Every agent launch goes through one **guard** that aborts on
+  a limit signature or on consecutive failures and returns an explicit "aborted" result
+  the persistence writer refuses; a content-addressed checkpoint (key = hash of the
+  exact prompt) lets a restarted run reuse every finished agent result byte for byte.
+  Deliberately no cap on deep checks — the guard reacts to failures, not to volume.
+- **A non-existent model id did not fail.** Another model silently served the call.
+  → After every run a script compares, per agent, the pinned model with the model that
+  actually answered (from the transcripts); the run record carries the result.
 
 ---
 
 ## Numbers
 
-*Verified from the production repo, as of 2026-07-20:*
+*Verified from the production repo, as of 2026-12-01:*
 
 | Metric | Value |
 |---|---|
-| Tracked postings (cross-run memory) | ~1,180 |
-| Runs in memory | 56 |
-| Scripts with an offline `--selftest` | 21 |
-| Discovery sources | WebSearch lanes (2 signals, saturation passes) · 4 free APIs (arbeitnow, Bundesagentur für Arbeit, remotive, himalayas) · employer watchlist feeds (Personio/Ashby/softgarden/RSS) · Gmail alert bridge |
-| Verification stages per posting | liveness gate + tiers 0/1/2 + adversarial counter-check |
-| Fit scale | fitScore 0–100 (match threshold 50) |
+| Tracked postings (cross-run memory) | ~1,700 |
+| Runs in memory | 110 (80 of them full pipeline runs) |
+| Scripts with an offline `--selftest` | 31 |
+| Offline plumbing checks | 224 + the judgement freeze test |
+| Discovery sources | WebSearch lanes (2 signals, 2 passes per run) · 2 free APIs (arbeitnow, himalayas) · employer watchlist feeds (Personio, Ashby, softgarden, Teamtailor/RSS, Greenhouse, Recruitee) · Gmail alert bridge |
+| Verification stages per posting | liveness gate + tiers 0/1/2 + adversarial counter-check (+ the years gate for Senior titles) |
+| Fit scale | fitScore 0–100, six-part rubric summed in code (match threshold 50) |
 
 (The numbers grow with every daily run.)
 
@@ -199,8 +239,9 @@ Real incidents from operation — and the architecture changes they triggered.
   level pinned explicitly.
 - **Bash / curl** — the 0-token liveness engine.
 - **GitHub Actions** — auto-merge of data to `main` only when the diff is confined
-  to the data files; a server-side deep-check gate; code CI (selftests + lint +
-  protected-path guard) before any code merge.
+  to the data files, behind a server-side deep-check gate; UI smoke tests for
+  dashboard changes; the deployments. The code selftests run locally before every
+  code merge (the automatic code-CI trigger is currently switched off).
 - **Google Drive API + Apps Script** — live data layer for the dashboard, the Gmail
   bridge, and the return channel for user actions.
 - **GitHub Pages + Apps Script ("the door")** — a cookie-less one-click path from
@@ -284,4 +325,5 @@ LICENSE              — MIT
 
 The excerpts (the liveness engine, the tier-0 prefilter, the criteria loader, the
 persistence gate block, a full selftest) contain **no** private criteria and no real
-company names — they show the mechanics, not the data.
+company names — they show the mechanics, not the data. Each excerpt's header names the
+production snapshot it was taken from.
